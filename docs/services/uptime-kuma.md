@@ -1,0 +1,35 @@
+# Uptime Kuma
+
+**Category:** Monitoring  
+**Status:** Operational
+
+## Purpose
+
+Uptime Kuma monitors the availability of important homelab hosts and web applications. It provides a dashboard showing service status and historical availability.
+
+## Deployment
+
+Uptime Kuma runs as a Docker service on the application server with persistent application data.
+
+## Monitoring
+
+The monitoring configuration includes checks for infrastructure hosts and important web services. Both host reachability and HTTP availability are monitored where appropriate.
+
+## Notifications
+
+Pushover is configured to deliver outage and recovery notifications to a mobile device.
+
+The notification setup distinguishes service-down alerts from recovery messages. Notification tokens and user keys are private and must never be committed to the repository.
+
+## Helpdesk integration
+
+Uptime Kuma sends events to Homelab Helpdesk. The integration supports ticket creation, updates and resolution as services move through outage and recovery states.
+
+## Operational checks
+
+- Confirm monitors are enabled and reporting.
+- Review notification delivery after changing credentials.
+- Check webhook behaviour after upgrades.
+- Avoid treating a dashboard status indicator as proof of the underlying host's complete health.
+
+Official project: [Uptime Kuma](https://github.com/louislam/uptime-kuma).
