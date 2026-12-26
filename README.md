@@ -1,84 +1,110 @@
 # Homelab Documentation
 
-Public documentation for a personal homelab covering virtualisation, networking, DNS, self-hosted services, monitoring, remote access and day-to-day operations.
+[![Documentation](https://img.shields.io/badge/Documentation-Live-brightgreen?style=for-the-badge)](https://saavanbhatt.github.io/homelab-documentation/)
+[![MkDocs](https://img.shields.io/badge/MkDocs-Material-blue?style=for-the-badge&logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Status](https://img.shields.io/badge/Project-Active-success?style=for-the-badge)](#)
 
-**Live site:** <https://saavanbhatt.github.io/homelab-documentation/>
+A central documentation repository for my personal homelab, covering its infrastructure, networking, services, architecture and operational procedures.
 
-The website is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), and is published to GitHub Pages by GitHub Actions.
+**[Visit the Documentation Website →](https://saavanbhatt.github.io/homelab-documentation/)**
 
-## Repository layout
+---
 
-| Path | Contents |
+## Overview
+
+This project documents the design, deployment and ongoing development of my personal homelab.
+
+The environment is built around Proxmox VE and a collection of self-hosted services, with a focus on infrastructure management, network services, monitoring, automation, security and remote access.
+
+The documentation records the architecture, configuration decisions, deployment processes and lessons learned throughout the project.
+
+## Infrastructure & Services
+
+The homelab currently includes:
+
+| Area | Technologies |
 |---|---|
-| `docs/` | Markdown pages, grouped by section (architecture, services, infrastructure, operations, development, roadmap) |
-| `docs/stylesheets/extra.css` | The site's visual identity: palette, typography, status badges, cards, diagram styling |
-| `docs/assets/` | Favicon |
-| `mkdocs.yml` | Site configuration, theme, Markdown extensions and navigation |
-| `.github/workflows/deploy.yml` | Builds the site and publishes it to the `gh-pages` branch |
+| Virtualisation | Proxmox VE |
+| Operating Systems | Debian, Ubuntu Server |
+| DNS & Network Services | Pi-hole, Nebula Sync |
+| Reverse Proxy | Nginx Proxy Manager |
+| Monitoring & Alerts | Uptime Kuma, Pushover |
+| Helpdesk | Custom Homelab Helpdesk |
+| Automation | Docker Compose, webhook integrations |
+| Media Server | Jellyfin |
+| Dashboard | Homarr |
+| Remote Access | Tailscale |
+| Documentation | MkDocs, Material for MkDocs, GitHub Pages |
 
-## Local preview
+## Documentation
 
-Requirements: Python 3.10 or newer.
+The documentation website contains the detailed project information, organised into the following areas:
 
-```bash
-python -m venv .venv
-source .venv/bin/activate       # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-mkdocs serve
+- **Architecture** – infrastructure design and network architecture.
+- **Infrastructure** – Proxmox hosts, virtual machines and containers.
+- **Services** – documentation for deployed applications and services.
+- **Operations** – maintenance, backups, monitoring and recovery procedures.
+- **Development** – project implementation and configuration details.
+- **Roadmap** – planned improvements and future development.
+
+Visit the [documentation website](https://saavanbhatt.github.io/homelab-documentation/) for the full content.
+
+## Repository Structure
+
+```text
+homelab-documentation/
+├── docs/                  # Documentation pages
+│   ├── architecture/
+│   ├── infrastructure/
+│   ├── services/
+│   ├── operations/
+│   ├── development/
+│   └── roadmap/
+├── .github/
+│   └── workflows/         # Documentation deployment workflow
+├── mkdocs.yml             # MkDocs configuration
+└── README.md              # Repository overview
 ```
 
-Open the local address printed by MkDocs (normally `http://127.0.0.1:8000`). Diagrams are drawn in the browser by Mermaid, so the page needs internet access to load it.
+*The directory structure may evolve as the documentation grows.*
 
-## Build the website
+## Built With
 
-```bash
-mkdocs build --strict
-```
+- [MkDocs](https://www.mkdocs.org/) – documentation generator.
+- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) – documentation theme.
+- [GitHub Pages](https://pages.github.com/) – website hosting.
+- [GitHub Actions](https://github.com/features/actions) – automated documentation builds and publishing.
 
-The generated website is written to `site/`. `--strict` turns broken links, missing pages and broken anchors into errors, which is how the deployment workflow runs it too.
+## Deployment
 
-## Writing documentation
+The documentation website is automatically built and published through GitHub Actions.
 
-### Status badges
+The deployment workflow:
 
-Use these in tables and page headers so every claim is clearly labelled:
+1. Installs the documentation dependencies.
+2. Builds the MkDocs website.
+3. Publishes the generated site to the `gh-pages` branch.
+4. GitHub Pages serves the published documentation.
 
-```html
-<span class="status">Operational</span>
-<span class="status status--dev">In development</span>
-<span class="status status--planned">Planned</span>
-<span class="status status--verify">Not verified</span>
-```
+Documentation source files are maintained in the main repository branch.
 
-Only mark something *Operational* once it is deployed and tested. Mark anything uncertain *Not verified*, or use a verification callout:
+## Security & Privacy
 
-```markdown
-!!! verify "Not yet verified: short title"
-    What needs confirming, and why it matters.
-```
+This repository is intended for public viewing.
 
-### Diagrams
+Sensitive information is deliberately excluded, including:
 
-Write [Mermaid](https://mermaid.js.org/) diagrams in a `mermaid` code fence. Wrap them in `<div class="diagram" markdown>` so wide diagrams scroll on small screens instead of shrinking. Diagrams must only show infrastructure that is actually documented, and must never contain private addresses or hostnames.
+- Passwords and credentials.
+- API keys, tokens and authentication secrets.
+- Private network configuration and sensitive internal details.
+- Personal information and private operational data.
 
-### Service pages
+Configuration examples are sanitised before publication.
 
-Start each service page with the `svc-meta` block (status, category, what it runs on, project link). Copy an existing service page as a template.
+## Project Status
 
-## Publishing
+This is an ongoing personal infrastructure project. The documentation is updated as services are introduced, configurations change and improvements are made.
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` runs when changes are pushed to the `main` branch. It builds the site with `mkdocs build --strict` and publishes the result to the **`gh-pages`** branch.
+---
 
-In the repository settings, open **Pages** and set the source to **Deploy from a branch**, with branch **`gh-pages`** and folder **`/ (root)`**.
-
-> **Note:** The workflow pushes to a branch, so the Pages source must be that branch. Setting the source to "GitHub Actions" does not publish the `gh-pages` branch.
-
-## Public-information policy
-
-This repository is public. It intentionally avoids publishing private network addresses, private hostnames, credentials, API tokens, encryption keys, `.env` files, personal account details or sensitive configuration exports.
-
-Review all changes before publishing. Examples in the documentation are illustrative and should not be treated as a copy of private configuration.
-
-## Documentation status
-
-Pages describe the known implementation at a high level. Details that have not yet been verified are identified as such, and planned work is not described as completed.
+**Maintained as part of my personal IT infrastructure and learning portfolio.**
