@@ -38,8 +38,5 @@ Homelab Helpdesk has an automated database backup process. Compressed database d
 - [ ] Document recovery priorities and dependencies.
 - [ ] Periodically test that backups are usable.
 
-!!! danger "Never publish backups"
-    Never commit backup files, database exports or credentials to this public repository.
-
 **Related:** [Helpdesk](../services/helpdesk.md) &middot; [Storage](../infrastructure/storage.md) &middot; [Maintenance](maintenance.md) &middot; [Roadmap](../roadmap/index.md)
 { .related }
