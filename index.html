@@ -6,11 +6,13 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentation of a personal homelab and its self-hosted infrastructure.">
+        <meta name="description" content="Public documentation of a personal homelab built on Proxmox, Pi-hole, Docker, Uptime Kuma, Tailscale and a custom helpdesk.">
       
       
         <meta name="author" content="Homelab">
       
+      
+        <link rel="canonical" href="https://saavanbhatt.github.io/homelab-documentation/">
       
       
       
@@ -20,12 +22,12 @@
         
       
       
-      <link rel="icon" href="assets/images/favicon.png">
+      <link rel="icon" href="assets/favicon.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Homelab Documentation</title>
+        <title>Personal Homelab Infrastructure - Homelab Documentation</title>
       
     
     
@@ -46,8 +48,8 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
@@ -69,7 +71,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -78,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#personal-homelab" class="md-skip">
+        <a href="#personal-homelab-infrastructure" class="md-skip">
           Skip to content
         </a>
       
@@ -95,7 +97,7 @@
     <a href="." title="Homelab Documentation" class="md-header__button md-logo" aria-label="Homelab Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 19h1a1 1 0 0 1 1 1h7v2h-7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1H2v-2h7a1 1 0 0 1 1-1h1v-2H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7zM4 3h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m5 4h1V5H9zm0 8h1v-2H9zM5 5v2h2V5zm0 8v2h2v-2z"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -112,7 +114,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Home
+              Personal Homelab Infrastructure
             
           </span>
         </div>
@@ -125,7 +127,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -135,7 +137,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -192,6 +194,18 @@
 </div>
       
     
+    
+      <div class="md-header__source">
+        <a href="https://github.com/saavanbhatt/homelab-documentation" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    saavanbhatt/homelab-documentation
+  </div>
+</a>
+      </div>
     
   </nav>
   
@@ -296,7 +310,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="operations/backups/" class="md-tabs__link">
+        <a href="operations/" class="md-tabs__link">
           
   
   
@@ -358,7 +372,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -372,11 +388,23 @@
     <a href="." title="Homelab Documentation" class="md-nav__button md-logo" aria-label="Homelab Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 19h1a1 1 0 0 1 1 1h7v2h-7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1H2v-2h7a1 1 0 0 1 1-1h1v-2H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7zM4 3h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m5 4h1V5H9zm0 8h1v-2H9zM5 5v2h2V5zm0 8v2h2v-2z"/></svg>
 
     </a>
     Homelab Documentation
   </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/saavanbhatt/homelab-documentation" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    saavanbhatt/homelab-documentation
+  </div>
+</a>
+    </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
     
@@ -447,32 +475,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#service-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Service status
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technology
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#explore-the-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Explore the documentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#project-principles" class="md-nav__link">
     <span class="md-ellipsis">
       
         Project principles
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#technology-at-a-glance" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Technology at a glance
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#project-status" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Project status
       
     </span>
   </a>
@@ -507,9 +557,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -708,9 +756,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
@@ -993,9 +1039,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
           <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
@@ -1166,9 +1210,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
           <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
@@ -1199,6 +1241,34 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -1367,9 +1437,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
           <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
@@ -1471,7 +1539,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1490,32 +1560,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#service-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Service status
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technology
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#explore-the-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Explore the documentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#project-principles" class="md-nav__link">
     <span class="md-ellipsis">
       
         Project principles
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#technology-at-a-glance" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Technology at a glance
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#project-status" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Project status
       
     </span>
   </a>
@@ -1536,122 +1628,204 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-<h1 id="personal-homelab">Personal Homelab<a class="headerlink" href="#personal-homelab" title="Permanent link">&para;</a></h1>
-<p>A practical, self-hosted environment used to learn, build and operate infrastructure technologies.</p>
-<p>This project brings together virtualisation, Linux servers, network services, DNS, reverse proxying, monitoring, remote access and media services. The aim is to build a useful home environment while developing skills in infrastructure administration and troubleshooting.</p>
-<div class="grid cards" markdown>
+  
+  
 
--   :material-server: **Virtualisation**
 
-    ---
-
-    Proxmox VE hosts virtual machines and containers for the homelab services.
-
-    [:octicons-arrow-right-24: Architecture](architecture/overview.md)
-
--   :material-lan: **Networking and DNS**
-
-    ---
-
-    A private LAN, redundant Pi-hole DNS instances and local service naming.
-
-    [:octicons-arrow-right-24: DNS design](architecture/dns-design.md)
-
--   :material-monitor-dashboard: **Monitoring and support**
-
-    ---
-
-    Uptime Kuma monitoring, Pushover alerts and automated helpdesk ticket handling.
-
-    [:octicons-arrow-right-24: Services](services/index.md)
-
--   :material-shield-lock: **Remote access**
-
-    ---
-
-    Tailscale subnet routing provides private access to the homelab while away.
-
-    [:octicons-arrow-right-24: Remote access](architecture/remote-access.md)
-
+<section class="hero">
+<p class="hero__eyebrow">Personal infrastructure &middot; public documentation</p>
+<h1 id="personal-homelab-infrastructure">Personal homelab infrastructure<a class="headerlink" href="#personal-homelab-infrastructure" title="Permanent link">&para;</a></h1>
+<p class="hero__lead">Two Proxmox hosts, redundant Pi-hole DNS, a Docker application server, monitoring that opens its own support tickets, and private remote access over Tailscale. Built to learn infrastructure administration, and run day to day.</p>
+<p><a class="md-button md-button--primary" href="architecture/overview/">Explore the architecture <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a>
+<a class="md-button" href="#service-status">Service status</a>
+<a class="md-button" href="roadmap/">Roadmap</a></p>
+<div class="stats">
+<div><b>2</b><span>Proxmox VE hosts</span></div>
+<div><b>2</b><span>Pi-hole DNS resolvers</span></div>
+<div><b>7</b><span>documented services</span></div>
+<div><b>0</b><span>inbound port forwards</span></div>
+</div>
+</section>
+<h2 id="the-environment">The environment<a class="headerlink" href="#the-environment" title="Permanent link">&para;</a></h2>
+<p>Everything runs on a private home network. Two physical Proxmox hosts carry the virtual machines and Linux containers; remote access is an authenticated Tailscale path rather than anything published to the internet.</p>
+<div class="diagram">
+<pre class="mermaid"><code>%%{init: {"flowchart": {"subGraphTitleMargin": {"top": 6, "bottom": 16}, "htmlLabels": true}}}%%
+flowchart TB
+    Internet((Internet))
+    Remote["Approved remote devices"]
+    subgraph Home["Private home network"]
+        Router["Home router&lt;br/&gt;DHCP"]
+        Switch["Network switch"]
+        H1["Proxmox host 1"]
+        H2["Proxmox host 2"]
+        APP["Application server VM&lt;br/&gt;Docker Compose services"]
+        DNS2["Secondary Pi-hole&lt;br/&gt;LXC"]
+        DNS1["Primary Pi-hole&lt;br/&gt;LXC"]
+        MEDIA["Media server VM&lt;br/&gt;Jellyfin"]
+        TS["Tailscale subnet router&lt;br/&gt;LXC"]
+    end
+    Internet --- Router --- Switch
+    Switch --- H1
+    Switch --- H2
+    H1 --- APP
+    H1 --- DNS2
+    H2 --- DNS1
+    H2 --- MEDIA
+    H2 --- TS
+    Remote -. "Tailscale" .-&gt; TS
+    classDef grp fill:none,stroke:#6b7a8c
+    class Home grp</code></pre>
+</div>
+<p class="diagram-note">Conceptual view only: no addresses, hostnames or exact configuration are published. Guest placement is shown as last recorded.</p>
+<h2 id="service-status">Service status<a class="headerlink" href="#service-status" title="Permanent link">&para;</a></h2>
+<div class="status-key">
+  <span class="item"><span class="status">Operational</span> deployed and in use</span>
+  <span class="item"><span class="status status--dev">In development</span> work has started</span>
+  <span class="item"><span class="status status--planned">Planned</span> not yet built</span>
+  <span class="item"><span class="status status--verify">Not verified</span> needs confirming</span>
 </div>
 
-<h2 id="project-principles">Project principles<a class="headerlink" href="#project-principles" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>Private by default:</strong> services are intended for local or authenticated private access, not public exposure.</li>
-<li><strong>Understandable operations:</strong> prefer clear configurations and manageable tools over unnecessary complexity.</li>
-<li><strong>Resilience:</strong> use redundant DNS, monitoring, notifications and backups where practical.</li>
-<li><strong>Document decisions:</strong> record what is deployed, why it was chosen and what remains planned.</li>
-<li><strong>Protect information:</strong> never publish credentials, tokens, private addresses or sensitive configuration exports.</li>
-</ul>
-<h2 id="technology-at-a-glance">Technology at a glance<a class="headerlink" href="#technology-at-a-glance" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Area</th>
-<th>Technology</th>
+<th>Component</th>
+<th>Role</th>
+<th>Runs on</th>
+<th>Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Virtualisation</td>
-<td>Proxmox VE</td>
+<td><a href="architecture/virtualisation/">Proxmox VE</a></td>
+<td>Virtualisation platform</td>
+<td>Two physical hosts</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>Server operating systems</td>
-<td>Debian and Ubuntu Server</td>
+<td><a href="services/pihole/">Pi-hole</a></td>
+<td>DNS filtering and local names</td>
+<td>Debian LXC, two instances</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>DNS filtering</td>
-<td>Pi-hole</td>
+<td><a href="services/nebula-sync/">Nebula Sync</a></td>
+<td>Keeps the Pi-hole instances aligned</td>
+<td>Docker</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>DNS synchronisation</td>
-<td>Nebula Sync</td>
+<td><a href="services/nginx-proxy-manager/">Nginx Proxy Manager</a></td>
+<td>Reverse proxy and friendly names</td>
+<td>Docker</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>Reverse proxy</td>
-<td>Nginx Proxy Manager</td>
+<td><a href="services/helpdesk/">Homelab Helpdesk</a></td>
+<td>Household support tickets</td>
+<td>Docker, with PostgreSQL</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>Containers</td>
-<td>Docker Compose</td>
+<td><a href="services/uptime-kuma/">Uptime Kuma</a></td>
+<td>Availability monitoring and alerts</td>
+<td>Docker</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>Monitoring</td>
-<td>Uptime Kuma</td>
+<td><a href="architecture/remote-access/">Tailscale</a></td>
+<td>Private remote access</td>
+<td>Debian LXC subnet router</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
-<td>Notifications</td>
-<td>Pushover</td>
-</tr>
-<tr>
-<td>Dashboard</td>
-<td>Homarr</td>
-</tr>
-<tr>
-<td>Helpdesk</td>
-<td>Custom Homelab Helpdesk</td>
-</tr>
-<tr>
+<td><a href="services/jellyfin/">Jellyfin</a></td>
 <td>Media server</td>
-<td>Jellyfin</td>
+<td>Native, Ubuntu Server VM</td>
+<td><span class="status">Operational</span> <span class="status status--planned">Storage planned</span></td>
 </tr>
 <tr>
-<td>Remote access</td>
-<td>Tailscale</td>
+<td><a href="services/homarr/">Homarr</a></td>
+<td>Service dashboard</td>
+<td>Docker</td>
+<td><span class="status">Installed</span> <span class="status status--planned">Refinement planned</span></td>
 </tr>
 <tr>
-<td>Documentation</td>
-<td>MkDocs Material and GitHub Pages</td>
+<td><a href="infrastructure/storage/">Media storage enclosure</a></td>
+<td>Multi-drive media storage</td>
+<td>Proxmox host, shared to the media VM</td>
+<td><span class="status status--planned">Planned</span></td>
+</tr>
+<tr>
+<td><a href="operations/backups/">Helpdesk restore test</a></td>
+<td>Proving the database backups restore</td>
+<td>Helpdesk database</td>
+<td><span class="status status--planned">Planned</span></td>
+</tr>
+<tr>
+<td><a href="roadmap/">Public documentation</a></td>
+<td>This site</td>
+<td>MkDocs and GitHub Pages</td>
+<td><span class="status status--dev">In development</span></td>
 </tr>
 </tbody>
 </table>
-<h2 id="project-status">Project status<a class="headerlink" href="#project-status" title="Permanent link">&para;</a></h2>
-<p>The core homelab services and remote access are operational. Storage expansion and selected improvements remain planned.</p>
-<p>See the <a href="roadmap/">project roadmap</a> for the distinction between completed work and future plans.</p>
+<h2 id="technology">Technology<a class="headerlink" href="#technology" title="Permanent link">&para;</a></h2>
+<div class="tech">
+  <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">LXC</span></div>
+  <div class="tech__label">Network and DNS</div><div><span class="chip">Pi-hole</span><span class="chip">Nebula Sync</span><span class="chip">Nginx Proxy Manager</span><span class="chip">Tailscale</span></div>
+  <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">Jellyfin</span></div>
+  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span></div>
+  <div class="tech__label">Documentation</div><div><span class="chip">MkDocs Material</span><span class="chip">GitHub Pages</span><span class="chip">GitHub Actions</span></div>
+</div>
+
+<h2 id="explore-the-documentation">Explore the documentation<a class="headerlink" href="#explore-the-documentation" title="Permanent link">&para;</a></h2>
+<div class="grid cards compact">
+<ul>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 19h1a1 1 0 0 1 1 1h7v2h-7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1H2v-2h7a1 1 0 0 1 1-1h1v-2H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7zM4 3h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m5 4h1V5H9zm0 8h1v-2H9zM5 5v2h2V5zm0 8v2h2v-2z"/></svg></span> <strong>Architecture</strong></p>
+<p>Hosts, network, DNS and remote access, with diagrams.</p>
+<p><a href="architecture/overview/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Overview</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.7 18.6v-1l1.1-.8c.1-.1.2-.2.1-.3l-1-1.7c0-.1-.2-.1-.3-.1l-1.2.5c-.3-.2-.6-.4-.9-.5l-.2-1.3c0-.1-.1-.2-.2-.2h-2c-.2 0-.3.1-.3.2l-.2 1.3c-.3.2-.5.3-.8.5l-1.2-.5c-.1 0-.2 0-.3.1l-1 1.7c0 .1 0 .2.1.3l1.1.8v1l-1.1.8c-.1.1-.2.2-.1.3l1 1.7c.1.1.2.1.3.1l1.2-.5c.2.2.5.4.8.5l.2 1.3c.1.1.2.2.3.2h2c.1 0 .2-.1.2-.2l.2-1.3c.3-.2.5-.3.8-.5l1.2.4c.1 0 .2 0 .3-.1l1-1.7c.1-.1.1-.2 0-.2zm-3.7.9c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5M12.3 22H3c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h18c1.1 0 2 .9 2 2v9.1c-.6-.6-1.3-1.1-2-1.4V6H3v14h8.3c.2.7.5 1.4 1 2"/></svg></span> <strong>Services</strong></p>
+<p>What runs, where it runs and how it is operated.</p>
+<p><a href="services/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Service catalogue</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15 6.04 7.5 12 10.85l5.96-3.35zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z"/></svg></span> <strong>Infrastructure</strong></p>
+<p>Docker, Linux systems and storage.</p>
+<p><a href="infrastructure/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Infrastructure</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm.5 6.5L9 12l2 2 4.5-4.5L17 11l-6 6z"/></svg></span> <strong>Operations</strong></p>
+<p>Backups, monitoring, maintenance, security and troubleshooting.</p>
+<p><a href="operations/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Operations</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg></span> <strong>Development</strong></p>
+<p>The design decisions behind the environment, and why.</p>
+<p><a href="development/decisions/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Technical decisions</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 15a3 3 0 0 1 3 3 3 3 0 0 1-3 3 2.99 2.99 0 0 1-2.83-2H14v-2h1.17c.41-1.17 1.52-2 2.83-2m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-9a1.43 1.43 0 0 0 1.43-1.43 1.43 1.43 0 1 0-2.86 0A1.43 1.43 0 0 0 18 8m0-5.43a4 4 0 0 1 4 4C22 9.56 18 14 18 14s-4-4.44-4-7.43a4 4 0 0 1 4-4M8.83 17H10v2H8.83A2.99 2.99 0 0 1 6 21a3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V14h2v1.17c.85.3 1.53.98 1.83 1.83M6 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M6 3a3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83V10H5V8.83A2.99 2.99 0 0 1 3 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m5 14v-2h2v2zm-4-6H5v-2h2z"/></svg></span> <strong>Roadmap</strong></p>
+<p>What is finished, what is planned, and what is in progress.</p>
+<p><a href="roadmap/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Roadmap</a></p>
+</li>
+</ul>
+</div>
+<h2 id="project-principles">Project principles<a class="headerlink" href="#project-principles" title="Permanent link">&para;</a></h2>
+<ul class="principles">
+  <li><strong>Private by default</strong>Services are intended for local or authenticated private access, not public exposure.</li>
+  <li><strong>Understandable operations</strong>Clear configurations and manageable tools are preferred over unnecessary complexity.</li>
+  <li><strong>Resilience</strong>Redundant DNS, monitoring, notifications and backups are used where practical.</li>
+  <li><strong>Documented decisions</strong>What is deployed, why it was chosen and what remains planned are all recorded.</li>
+  <li><strong>Protected information</strong>Credentials, tokens, private addresses and sensitive exports are never published.</li>
+</ul>
+
 <div class="admonition warning">
 <p class="admonition-title">Public documentation</p>
 <p>This site deliberately omits private network details and secrets. It is not an operational runbook containing live credentials or exact internal connection information.</p>
@@ -1663,8 +1837,13 @@
 
 
 
+  
+  
 
 
+
+
+  
 
 
 
@@ -1673,6 +1852,8 @@
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
@@ -1686,9 +1867,39 @@
       
         <footer class="md-footer">
   
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+        
+          
+          <a href="architecture/overview/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Overview
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Public documentation &middot; private addresses, hostnames and secrets are deliberately never published here
+    </div>
   
   
     Made with
@@ -1711,7 +1922,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.instant", "navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link", "content.tooltips"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
