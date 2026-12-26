@@ -29,9 +29,6 @@ Pushover is configured to deliver outage and recovery notifications to a mobile 
 
 The notification setup distinguishes service-down alerts from recovery messages.
 
-!!! danger "Keep notification credentials private"
-    Notification tokens and user keys are private and must never be committed to the repository.
-
 ## Helpdesk integration
 
 Uptime Kuma sends events to [Homelab Helpdesk](helpdesk.md). The integration supports ticket creation, updates and resolution as services move through outage and recovery states. The full workflow is shown in [monitoring and alerting](../operations/monitoring.md).
