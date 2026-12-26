@@ -1,0 +1,116 @@
+site_name: Homelab Documentation
+site_description: Public documentation of a personal homelab - Proxmox virtualisation, redundant Pi-hole DNS, Docker services, monitoring, helpdesk automation and private remote access.
+site_author: Homelab
+site_url: https://saavanbhatt.github.io/homelab-documentation/
+
+repo_name: saavanbhatt/homelab-documentation
+repo_url: https://github.com/saavanbhatt/homelab-documentation
+
+copyright: Public documentation &middot; private addresses, hostnames and secrets are deliberately never published here
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  favicon: assets/favicon.svg
+  icon:
+    logo: material/server-network
+    repo: fontawesome/brands/github
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+  palette:
+    # Dark is the default; the toggle switches to the light scheme.
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+# With --strict these turn broken links and anchors into build failures.
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Virtualisation: architecture/virtualisation.md
+      - Network design: architecture/network-design.md
+      - DNS design: architecture/dns-design.md
+      - Remote access: architecture/remote-access.md
+  - Services:
+      - Overview: services/index.md
+      - Pi-hole: services/pihole.md
+      - Nebula Sync: services/nebula-sync.md
+      - Nginx Proxy Manager: services/nginx-proxy-manager.md
+      - Homelab Helpdesk: services/helpdesk.md
+      - Uptime Kuma: services/uptime-kuma.md
+      - Homarr: services/homarr.md
+      - Jellyfin: services/jellyfin.md
+  - Infrastructure:
+      - Overview: infrastructure/index.md
+      - Docker environment: infrastructure/docker.md
+      - Linux systems: infrastructure/linux.md
+      - Storage: infrastructure/storage.md
+  - Operations:
+      - Overview: operations/index.md
+      - Backups and recovery: operations/backups.md
+      - Monitoring and alerting: operations/monitoring.md
+      - Maintenance: operations/maintenance.md
+      - Security practices: operations/security.md
+      - Troubleshooting: operations/troubleshooting.md
+  - Development:
+      - Technical decisions: development/decisions.md
+  - Roadmap: roadmap/index.md

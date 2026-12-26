@@ -1,0 +1,68 @@
+---
+description: A starting-point troubleshooting guide for unavailable services, name resolution, remote access and helpdesk automation.
+---
+
+# Troubleshooting
+
+## A service is unavailable
+
+<div class="diagram" markdown>
+
+```mermaid
+flowchart TD
+    A["Service unavailable"] --> B["Check the Uptime Kuma monitor"]
+    B --> C{"Host or VM running<br/>in Proxmox?"}
+    C -- "No" --> C1["Start it and review<br/>why it stopped"]
+    C -- "Yes" --> D{"Application process or<br/>container healthy?"}
+    D -- "No" --> D1["Review recent application logs"]
+    D -- "Yes" --> E{"Does the local name<br/>resolve?"}
+    E -- "No" --> E1["Check DNS resolution"]
+    E -- "Yes" --> F["Check reverse-proxy routing"]
+```
+
+</div>
+
+1. Check the relevant Uptime Kuma monitor.
+2. Confirm the host or VM is running in Proxmox.
+3. Check whether the application process or container is healthy.
+4. Review recent application logs.
+5. Check DNS resolution if the service is normally accessed by a local name.
+6. Check reverse-proxy routing if the backend is healthy but the friendly URL fails.
+
+## By symptom
+
+=== "Name does not resolve"
+
+    - Confirm the client is using the intended DNS configuration.
+    - Check the local DNS record on the primary Pi-hole.
+    - Confirm the record has synchronised to the secondary Pi-hole.
+    - If remote, confirm Tailscale is connected and split DNS is active.
+
+    Test each resolver independently. The placeholders below stand for a resolver and a service name:
+
+    ```bash
+    nslookup <service-name> <resolver>
+    ```
+
+=== "Remote access is unavailable"
+
+    - Confirm the client is connected to Tailscale.
+    - Check the subnet-router device is online.
+    - Confirm the subnet route is approved.
+    - Check the relevant DNS configuration.
+    - Test reachability separately from name resolution.
+
+=== "Helpdesk automation misbehaves"
+
+    - Check the relevant Uptime Kuma monitor history.
+    - Review webhook delivery and application logs.
+    - Confirm that outage and recovery events are both being processed.
+    - Avoid exposing webhook URLs or secret values in screenshots or logs.
+
+!!! tip "Separate the two questions"
+    Name resolution and network reachability fail in different ways. Testing a service by its name and then by its address, where you are permitted to, quickly shows which of the two is broken.
+
+This guide is a starting point. Add verified, service-specific recovery steps as operational experience grows.
+
+**Related:** [Monitoring and alerting](monitoring.md) &middot; [DNS design](../architecture/dns-design.md) &middot; [Remote access](../architecture/remote-access.md) &middot; [Nginx Proxy Manager](../services/nginx-proxy-manager.md)
+{ .related }
