@@ -4,7 +4,7 @@ description: Catalogue of the self-hosted services running in the homelab, with 
 
 # Services
 
-The homelab runs a collection of self-hosted services for network infrastructure, monitoring, support, dashboards and media.
+The homelab runs a collection of self-hosted services for network infrastructure, monitoring, support, dashboards, automation and media.
 
 | Service | Role | Platform | Current state |
 |---|---|---|---|
@@ -13,7 +13,8 @@ The homelab runs a collection of self-hosted services for network infrastructure
 | [Nginx Proxy Manager](nginx-proxy-manager.md) | Web reverse proxy | Docker | <span class="status">Operational</span> |
 | [Homelab Helpdesk](helpdesk.md) | Household support tickets | Docker, with PostgreSQL | <span class="status">Operational</span> |
 | [Uptime Kuma](uptime-kuma.md) | Service availability monitoring | Docker | <span class="status">Operational</span> |
-| [Homarr](homarr.md) | Homelab dashboard | Docker | <span class="status">Installed</span> <span class="status status--planned">Refinement planned</span> |
+| [Homarr](homarr.md) | Homelab dashboard | Docker | <span class="status">Operational</span> |
+| [n8n](n8n.md) | Workflow automation and reporting | Docker Compose | <span class="status">Operational</span> |
 | [Jellyfin](jellyfin.md) | Media server | Native, Ubuntu Server VM | <span class="status">Operational</span> <span class="status status--planned">Storage planned</span> |
 
 Each service page explains its purpose, deployment approach and operational notes without exposing private configuration.
@@ -29,6 +30,10 @@ Each service page explains its purpose, deployment approach and operational note
 -   :material-bell-ring-outline: **Monitoring and support**
 
     [Uptime Kuma](uptime-kuma.md) &middot; [Homelab Helpdesk](helpdesk.md)
+
+-   :material-robot-outline: **Automation**
+
+    [n8n](n8n.md)
 
 -   :material-monitor-dashboard: **Dashboard and media**
 
