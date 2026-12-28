@@ -23,7 +23,8 @@ This roadmap distinguishes deployed functionality from work that is still planne
 - [x] Uptime Kuma monitoring.
 - [x] Pushover outage and recovery notifications.
 - [x] Uptime Kuma to Helpdesk ticket lifecycle automation.
-- [x] Homarr dashboard installed and populated.
+- [x] Homarr dashboard installed, populated and integrated with n8n health checks.
+- [x] n8n deployed for scheduled health reporting and workflow-failure notifications.
 - [x] Jellyfin installed natively on a dedicated VM.
 - [x] Tailscale subnet routing and remote split DNS.
 
@@ -32,12 +33,11 @@ This roadmap distinguishes deployed functionality from work that is still planne
 | Item | Area | State |
 |---|---|---|
 | Complete and maintain public technical documentation | Documentation | <span class="status status--dev">In development</span> |
-| Refine the Homarr dashboard and add documentation shortcuts | Services | <span class="status status--planned">Planned</span> |
 | Expand media storage using a suitable multi-drive enclosure | Storage | <span class="status status--planned">Planned</span> |
 | Configure and validate shared storage for the media server | Storage | <span class="status status--planned">Planned</span> |
 | Test Helpdesk database restoration | Recovery | <span class="status status--planned">Planned</span> |
 | Improve and test broader VM and container backup coverage | Recovery | <span class="status status--planned">Planned</span> |
-| Consider n8n for additional automation | Automation | <span class="status status--planned">Planned</span> |
+
 
 !!! note "How items are marked"
     Only mark an item complete after it has been implemented and tested. Keep future ideas in the planned section until they are genuinely deployed. An item is marked *in development* only once work on it has demonstrably started.
