@@ -13,6 +13,7 @@ A simple maintenance routine helps keep the homelab reliable:
 - [ ] Review Docker service updates before deploying them.
 - [ ] Check Pi-hole synchronisation status.
 - [ ] Review Uptime Kuma alerts and monitor history.
+- [ ] Review n8n workflow execution history and confirm scheduled reports are being delivered.
 - [ ] Confirm scheduled backups are completing.
 - [ ] Check storage capacity.
 
@@ -47,5 +48,5 @@ flowchart TD
 
 Significant changes should be recorded in the repository's development notes or commit history. Do not include secrets or sensitive command output.
 
-**Related:** [Backups and recovery](backups.md) &middot; [Docker environment](../infrastructure/docker.md) &middot; [Monitoring and alerting](monitoring.md)
+**Related:** [Backups and recovery](backups.md) &middot; [n8n](../services/n8n.md) &middot; [Docker environment](../infrastructure/docker.md) &middot; [Monitoring and alerting](monitoring.md)
 { .related }
