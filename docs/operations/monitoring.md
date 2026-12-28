@@ -12,7 +12,20 @@ Uptime Kuma checks important infrastructure hosts and web applications. This pro
 
 Pushover sends mobile notifications for service outages and recoveries.
 
-The monitoring system is also integrated with Homelab Helpdesk so relevant outages can be tracked as tickets.
+The monitoring system is also integrated with Homelab Helpdesk so relevant outages can be tracked as tickets. n8n provides a separate automation layer for scheduled health reporting and workflow-failure notifications.
+
+
+## Automated health reporting
+
+n8n runs a daily workflow at 08:00 (Europe/London). It collects information from the Proxmox hosts, Pi-hole instances and Uptime Kuma metrics, then sends an HTML health report by email.
+
+This report complements Uptime Kuma: the report provides a scheduled summary of several systems, while Uptime Kuma continues to provide ongoing availability checks and outage/recovery alerts.
+
+## Workflow failure notifications
+
+A separate n8n error workflow sends an email and a Pushover notification when a workflow execution fails. It is configured as the error workflow for the Daily Homelab Health Report.
+
+The notification workflow has been manually tested. Re-test it after changing its nodes, credentials or notification destinations.
 
 ## Event lifecycle
 
@@ -64,5 +77,5 @@ The integration has been tested for normal outage and recovery behaviour, duplic
 - [ ] Test recovery events as well as outage events.
 - [ ] Check that test events do not create unintended tickets.
 
-**Related:** [Uptime Kuma](../services/uptime-kuma.md) &middot; [Homelab Helpdesk](../services/helpdesk.md) &middot; [Troubleshooting](troubleshooting.md)
+**Related:** [Uptime Kuma](../services/uptime-kuma.md) &middot; [Homelab Helpdesk](../services/helpdesk.md) &middot; [n8n](../services/n8n.md) &middot; [Troubleshooting](troubleshooting.md)
 { .related }
