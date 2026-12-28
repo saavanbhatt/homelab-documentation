@@ -18,7 +18,7 @@
         <link rel="prev" href="../uptime-kuma/">
       
       
-        <link rel="next" href="../jellyfin/">
+        <link rel="next" href="../n8n/">
       
       
         
@@ -948,10 +948,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#future-improvements" class="md-nav__link">
+  <a href="#availability-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Future improvements
+        Availability checks
       
     </span>
   </a>
@@ -973,6 +973,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../n8n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    n8n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1574,10 +1602,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#future-improvements" class="md-nav__link">
+  <a href="#availability-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Future improvements
+        Availability checks
       
     </span>
   </a>
@@ -1617,7 +1645,7 @@
 
 <h1 id="homarr">Homarr<a class="headerlink" href="#homarr" title="Permanent link">&para;</a></h1>
 <dl class="svc-meta">
-  <div><dt>Status</dt><dd><span class="status">Installed</span> <span class="status status--planned">Refinement planned</span></dd></div>
+  <div><dt>Status</dt><dd><span class="status">Operational</span></dd></div>
   <div><dt>Category</dt><dd>Dashboard</dd></div>
   <div><dt>Runs on</dt><dd>Docker, on the application server</dd></div>
   <div><dt>Project</dt><dd><a href="https://homarr.dev/">Homarr</a></dd></div>
@@ -1627,21 +1655,14 @@
 <p>Homarr provides a central dashboard for accessing homelab services and management interfaces.</p>
 <p>The board is organised into categories so related services can be found quickly.</p>
 <h2 id="current-use">Current use<a class="headerlink" href="#current-use" title="Permanent link">&para;</a></h2>
-<p>The dashboard contains sections for infrastructure, network and DNS, monitoring, media and support. Applications include the relevant Proxmox hosts, Pi-hole dashboards, Nginx Proxy Manager, Uptime Kuma, Jellyfin and Homelab Helpdesk.</p>
-<h2 id="future-improvements">Future improvements<a class="headerlink" href="#future-improvements" title="Permanent link">&para;</a></h2>
-<div class="admonition planned">
-<p class="admonition-title">Planned</p>
-<ul>
-<li>Add links to internal operational documentation.</li>
-<li>Add links to official vendor documentation.</li>
-<li>Refine application status checks.</li>
-<li>Consider useful system statistics and shortcuts.</li>
-</ul>
-</div>
+<p>The dashboard contains sections for infrastructure, network and DNS, monitoring, media, support and automation. Applications include the relevant Proxmox hosts, Pi-hole dashboards, Nginx Proxy Manager, Uptime Kuma, Jellyfin, Homelab Helpdesk and n8n.</p>
+<h2 id="availability-checks">Availability checks<a class="headerlink" href="#availability-checks" title="Permanent link">&para;</a></h2>
+<p>Application tiles can use health checks to show whether a service is responding. The n8n tile uses its health endpoint over the shared Docker proxy network. This checks the application directly from Homarr rather than relying on a browser-side URL.</p>
+<p>The Homarr Compose deployment attaches the container to both its project network and the shared proxy network so it can reach selected proxy-connected services.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Permanent link">&para;</a></h2>
 <p>The dashboard is intended for private access. Do not publish screenshots that reveal private hostnames, addresses, account names or management details.</p>
 <p>Official project: <a href="https://homarr.dev/">Homarr</a>.</p>
-<p class="related"><strong>Related:</strong> <a href="../">Services overview</a> &middot; <a href="../../roadmap/">Roadmap</a></p>
+<p class="related"><strong>Related:</strong> <a href="../">Services overview</a> &middot; <a href="../n8n/">n8n</a> &middot; <a href="../../infrastructure/docker/">Docker environment</a></p>
 
 
 
@@ -1699,13 +1720,13 @@
         
         
           
-          <a href="../jellyfin/" class="md-footer__link md-footer__link--next" aria-label="Next: Jellyfin">
+          <a href="../n8n/" class="md-footer__link md-footer__link--next" aria-label="Next: n8n">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Jellyfin
+                n8n
               </div>
             </div>
             <div class="md-footer__button md-icon">

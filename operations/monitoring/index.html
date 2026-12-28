@@ -889,6 +889,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../services/n8n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    n8n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../services/jellyfin/" class="md-nav__link">
         
   
@@ -1290,6 +1318,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#automated-health-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Automated health reporting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#workflow-failure-notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow failure notifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#event-lifecycle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1574,6 +1624,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#automated-health-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Automated health reporting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#workflow-failure-notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow failure notifications
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#event-lifecycle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1620,7 +1692,13 @@
 <p>Uptime Kuma checks important infrastructure hosts and web applications. This provides visibility of availability and helps identify service interruptions.</p>
 <h2 id="alerting">Alerting<a class="headerlink" href="#alerting" title="Permanent link">&para;</a></h2>
 <p>Pushover sends mobile notifications for service outages and recoveries.</p>
-<p>The monitoring system is also integrated with Homelab Helpdesk so relevant outages can be tracked as tickets.</p>
+<p>The monitoring system is also integrated with Homelab Helpdesk so relevant outages can be tracked as tickets. n8n provides a separate automation layer for scheduled health reporting and workflow-failure notifications.</p>
+<h2 id="automated-health-reporting">Automated health reporting<a class="headerlink" href="#automated-health-reporting" title="Permanent link">&para;</a></h2>
+<p>n8n runs a daily workflow at 08:00 (Europe/London). It collects information from the Proxmox hosts, Pi-hole instances and Uptime Kuma metrics, then sends an HTML health report by email.</p>
+<p>This report complements Uptime Kuma: the report provides a scheduled summary of several systems, while Uptime Kuma continues to provide ongoing availability checks and outage/recovery alerts.</p>
+<h2 id="workflow-failure-notifications">Workflow failure notifications<a class="headerlink" href="#workflow-failure-notifications" title="Permanent link">&para;</a></h2>
+<p>A separate n8n error workflow sends an email and a Pushover notification when a workflow execution fails. It is configured as the error workflow for the Daily Homelab Health Report.</p>
+<p>The notification workflow has been manually tested. Re-test it after changing its nodes, credentials or notification destinations.</p>
 <h2 id="event-lifecycle">Event lifecycle<a class="headerlink" href="#event-lifecycle" title="Permanent link">&para;</a></h2>
 <p>The intended event flow is:</p>
 <div class="diagram">
@@ -1669,7 +1747,7 @@ flowchart TB
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test recovery events as well as outage events.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check that test events do not create unintended tickets.</li>
 </ul>
-<p class="related"><strong>Related:</strong> <a href="../../services/uptime-kuma/">Uptime Kuma</a> &middot; <a href="../../services/helpdesk/">Homelab Helpdesk</a> &middot; <a href="../troubleshooting/">Troubleshooting</a></p>
+<p class="related"><strong>Related:</strong> <a href="../../services/uptime-kuma/">Uptime Kuma</a> &middot; <a href="../../services/helpdesk/">Homelab Helpdesk</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../troubleshooting/">Troubleshooting</a></p>
 
 
 

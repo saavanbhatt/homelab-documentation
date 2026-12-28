@@ -991,6 +991,34 @@
   
   
     <li class="md-nav__item">
+      <a href="services/n8n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    n8n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="services/jellyfin/" class="md-nav__link">
         
   
@@ -1646,7 +1674,7 @@
 <div class="stats">
 <div><b>2</b><span>Proxmox VE hosts</span></div>
 <div><b>2</b><span>Pi-hole DNS resolvers</span></div>
-<div><b>7</b><span>documented services</span></div>
+<div><b>8</b><span>documented services</span></div>
 <div><b>0</b><span>inbound port forwards</span></div>
 </div>
 </section>
@@ -1751,7 +1779,13 @@ flowchart TB
 <td><a href="services/homarr/">Homarr</a></td>
 <td>Service dashboard</td>
 <td>Docker</td>
-<td><span class="status">Installed</span> <span class="status status--planned">Refinement planned</span></td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
+<td><a href="services/n8n/">n8n</a></td>
+<td>Workflow automation and reporting</td>
+<td>Docker Compose</td>
+<td><span class="status">Operational</span></td>
 </tr>
 <tr>
 <td><a href="infrastructure/storage/">Media storage enclosure</a></td>
@@ -1777,8 +1811,8 @@ flowchart TB
 <div class="tech">
   <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">LXC</span></div>
   <div class="tech__label">Network and DNS</div><div><span class="chip">Pi-hole</span><span class="chip">Nebula Sync</span><span class="chip">Nginx Proxy Manager</span><span class="chip">Tailscale</span></div>
-  <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">Jellyfin</span></div>
-  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span></div>
+  <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">n8n</span><span class="chip">Jellyfin</span></div>
+  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span></div>
   <div class="tech__label">Documentation</div><div><span class="chip">MkDocs Material</span><span class="chip">GitHub Pages</span><span class="chip">GitHub Actions</span></div>
 </div>
 

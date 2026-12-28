@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Docker Compose on a dedicated Ubuntu Server VM hosts the proxy, helpdesk, monitoring, dashboard and DNS-sync services.">
+        <meta name="description" content="Docker Compose on a dedicated Ubuntu Server VM hosts the proxy, helpdesk, monitoring, dashboard, automation and DNS-sync services.">
       
       
         <meta name="author" content="Homelab">
@@ -889,6 +889,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../services/n8n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    n8n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../services/jellyfin/" class="md-nav__link">
         
   
@@ -1653,17 +1681,21 @@ flowchart TB
         end
         Kuma["Uptime Kuma"]
         Homarr["Homarr"]
+        n8n["n8n and task runner"]
         Nebula["Nebula Sync"]
     end
     Jelly["Jellyfin&lt;br/&gt;separate VM, native install"]
     Pi["Pi-hole instances&lt;br/&gt;LXC"]
     Push["Pushover"]
+    Mail["Gmail email"]
     NPM --&gt; App
     NPM --&gt; Kuma
     NPM --&gt; Jelly
     App --- DB
     Kuma -- "webhook events" --&gt; App
     Kuma -- "alerts" --&gt; Push
+    n8n -- "failure alerts" --&gt; Push
+    n8n -- "daily health report and failure email" --&gt; Mail
     Nebula -.- Pi
     classDef grp fill:none,stroke:#6b7a8c
     class Host,HD grp</code></pre>
@@ -1698,6 +1730,11 @@ flowchart TB
 <td><a href="../../services/homarr/">Homarr</a></td>
 <td>Dashboard</td>
 <td>Central entry point to services and management interfaces</td>
+</tr>
+<tr>
+<td><a href="../../services/n8n/">n8n</a></td>
+<td>Automation</td>
+<td>Scheduled health report and workflow failure notifications</td>
 </tr>
 <tr>
 <td><a href="../../services/nebula-sync/">Nebula Sync</a></td>
