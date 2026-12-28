@@ -21,7 +21,7 @@ hide:
 <div class="stats">
   <div><b>2</b><span>Proxmox VE hosts</span></div>
   <div><b>2</b><span>Pi-hole DNS resolvers</span></div>
-  <div><b>7</b><span>documented services</span></div>
+  <div><b>8</b><span>documented services</span></div>
   <div><b>0</b><span>inbound port forwards</span></div>
 </div>
 
@@ -86,7 +86,8 @@ Conceptual view only: no addresses, hostnames or exact configuration are publish
 | [Uptime Kuma](services/uptime-kuma.md) | Availability monitoring and alerts | Docker | <span class="status">Operational</span> |
 | [Tailscale](architecture/remote-access.md) | Private remote access | Debian LXC subnet router | <span class="status">Operational</span> |
 | [Jellyfin](services/jellyfin.md) | Media server | Native, Ubuntu Server VM | <span class="status">Operational</span> <span class="status status--planned">Storage planned</span> |
-| [Homarr](services/homarr.md) | Service dashboard | Docker | <span class="status">Installed</span> <span class="status status--planned">Refinement planned</span> |
+| [Homarr](services/homarr.md) | Service dashboard | Docker | <span class="status">Operational</span> |
+| [n8n](services/n8n.md) | Workflow automation and reporting | Docker Compose | <span class="status">Operational</span> |
 | [Media storage enclosure](infrastructure/storage.md) | Multi-drive media storage | Proxmox host, shared to the media VM | <span class="status status--planned">Planned</span> |
 | [Helpdesk restore test](operations/backups.md) | Proving the database backups restore | Helpdesk database | <span class="status status--planned">Planned</span> |
 | [Public documentation](roadmap/index.md) | This site | MkDocs and GitHub Pages | <span class="status status--dev">In development</span> |
@@ -96,8 +97,8 @@ Conceptual view only: no addresses, hostnames or exact configuration are publish
 <div class="tech">
   <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">LXC</span></div>
   <div class="tech__label">Network and DNS</div><div><span class="chip">Pi-hole</span><span class="chip">Nebula Sync</span><span class="chip">Nginx Proxy Manager</span><span class="chip">Tailscale</span></div>
-  <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">Jellyfin</span></div>
-  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span></div>
+  <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">n8n</span><span class="chip">Jellyfin</span></div>
+  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span></div>
   <div class="tech__label">Documentation</div><div><span class="chip">MkDocs Material</span><span class="chip">GitHub Pages</span><span class="chip">GitHub Actions</span></div>
 </div>
 
