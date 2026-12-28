@@ -5,7 +5,7 @@ description: Homarr is the central dashboard linking to homelab services and man
 # Homarr
 
 <dl class="svc-meta">
-  <div><dt>Status</dt><dd><span class="status">Installed</span> <span class="status status--planned">Refinement planned</span></dd></div>
+  <div><dt>Status</dt><dd><span class="status">Operational</span></dd></div>
   <div><dt>Category</dt><dd>Dashboard</dd></div>
   <div><dt>Runs on</dt><dd>Docker, on the application server</dd></div>
   <div><dt>Project</dt><dd><a href="https://homarr.dev/">Homarr</a></dd></div>
@@ -19,19 +19,13 @@ The board is organised into categories so related services can be found quickly.
 
 ## Current use
 
-The dashboard contains sections for infrastructure, network and DNS, monitoring, media and support. Applications include the relevant Proxmox hosts, Pi-hole dashboards, Nginx Proxy Manager, Uptime Kuma, Jellyfin and Homelab Helpdesk.
+The dashboard contains sections for infrastructure, network and DNS, monitoring, media, support and automation. Applications include the relevant Proxmox hosts, Pi-hole dashboards, Nginx Proxy Manager, Uptime Kuma, Jellyfin, Homelab Helpdesk and n8n.
 
-## Future improvements
+## Availability checks
 
-<div class="admonition planned" markdown>
-<p class="admonition-title">Planned</p>
+Application tiles can use health checks to show whether a service is responding. The n8n tile uses its health endpoint over the shared Docker proxy network. This checks the application directly from Homarr rather than relying on a browser-side URL.
 
-- Add links to internal operational documentation.
-- Add links to official vendor documentation.
-- Refine application status checks.
-- Consider useful system statistics and shortcuts.
-
-</div>
+The Homarr Compose deployment attaches the container to both its project network and the shared proxy network so it can reach selected proxy-connected services.
 
 ## Security
 
@@ -39,5 +33,5 @@ The dashboard is intended for private access. Do not publish screenshots that re
 
 Official project: [Homarr](https://homarr.dev/).
 
-**Related:** [Services overview](index.md) &middot; [Roadmap](../roadmap/index.md)
+**Related:** [Services overview](index.md) &middot; [n8n](n8n.md) &middot; [Docker environment](../infrastructure/docker.md)
 { .related }
