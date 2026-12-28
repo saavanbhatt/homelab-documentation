@@ -1,5 +1,5 @@
 site_name: Homelab Documentation
-site_description: Public documentation of a personal homelab - Proxmox virtualisation, redundant Pi-hole DNS, Docker services, monitoring, helpdesk automation and private remote access.
+site_description: Public documentation of a personal homelab - Proxmox virtualisation, redundant Pi-hole DNS, Docker services, n8n workflow automation, monitoring, helpdesk automation and private remote access.
 site_author: Homelab
 site_url: https://saavanbhatt.github.io/homelab-documentation/
 
@@ -98,6 +98,7 @@ nav:
       - Homelab Helpdesk: services/helpdesk.md
       - Uptime Kuma: services/uptime-kuma.md
       - Homarr: services/homarr.md
+      - n8n: services/n8n.md
       - Jellyfin: services/jellyfin.md
   - Infrastructure:
       - Overview: infrastructure/index.md
