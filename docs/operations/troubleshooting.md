@@ -29,6 +29,16 @@ flowchart TD
 5. Check DNS resolution if the service is normally accessed by a local name.
 6. Check reverse-proxy routing if the backend is healthy but the friendly URL fails.
 
+## n8n workflow fails
+
+- Open the workflow's execution history and identify the failed node.
+- Check whether the upstream service is available before changing the workflow.
+- Review credential status in n8n without copying credential values into notes or screenshots.
+- If the workflow uses an API or webhook, check the relevant service logs and response status.
+- Confirm that the configured error workflow is active and that its email and Pushover notification steps still work.
+
+Do not publish execution data or workflow exports until they have been checked for credentials, tokens, private endpoints and personal data.
+
 ## By symptom
 
 === "Name does not resolve"
@@ -64,5 +74,5 @@ flowchart TD
 
 This guide is a starting point. Add verified, service-specific recovery steps as operational experience grows.
 
-**Related:** [Monitoring and alerting](monitoring.md) &middot; [DNS design](../architecture/dns-design.md) &middot; [Remote access](../architecture/remote-access.md) &middot; [Nginx Proxy Manager](../services/nginx-proxy-manager.md)
+**Related:** [Monitoring and alerting](monitoring.md) &middot; [n8n](../services/n8n.md) &middot; [DNS design](../architecture/dns-design.md) &middot; [Remote access](../architecture/remote-access.md) &middot; [Nginx Proxy Manager](../services/nginx-proxy-manager.md)
 { .related }
