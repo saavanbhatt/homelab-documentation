@@ -1,5 +1,5 @@
 ---
-description: Docker Compose on a dedicated Ubuntu Server VM hosts the proxy, helpdesk, monitoring, dashboard and DNS-sync services.
+description: Docker Compose on a dedicated Ubuntu Server VM hosts the proxy, helpdesk, monitoring, dashboard, automation and DNS-sync services.
 ---
 
 # Docker environment
@@ -25,17 +25,21 @@ flowchart TB
         end
         Kuma["Uptime Kuma"]
         Homarr["Homarr"]
+        n8n["n8n and task runner"]
         Nebula["Nebula Sync"]
     end
     Jelly["Jellyfin<br/>separate VM, native install"]
     Pi["Pi-hole instances<br/>LXC"]
     Push["Pushover"]
+    Mail["Gmail email"]
     NPM --> App
     NPM --> Kuma
     NPM --> Jelly
     App --- DB
     Kuma -- "webhook events" --> App
     Kuma -- "alerts" --> Push
+    n8n -- "failure alerts" --> Push
+    n8n -- "daily health report and failure email" --> Mail
     Nebula -.- Pi
     classDef grp fill:none,stroke:#6b7a8c
     class Host,HD grp
@@ -54,6 +58,7 @@ Services outside the Docker host are shown without a surrounding box. Jellyfin i
 | [Homelab Helpdesk](../services/helpdesk.md) | Support tickets | Runs with its PostgreSQL database |
 | [Uptime Kuma](../services/uptime-kuma.md) | Monitoring | Persistent application data |
 | [Homarr](../services/homarr.md) | Dashboard | Central entry point to services and management interfaces |
+| [n8n](../services/n8n.md) | Automation | Scheduled health report and workflow failure notifications |
 | [Nebula Sync](../services/nebula-sync.md) | Pi-hole synchronisation | Configured through a protected environment file |
 
 ## Operational practices
