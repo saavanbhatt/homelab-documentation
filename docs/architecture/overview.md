@@ -60,6 +60,7 @@ flowchart TB
     subgraph Apps["Application services"]
         HD["Homelab Helpdesk"]
         Kuma["Uptime Kuma"]
+        n8n["n8n automation"]
         Jelly["Jellyfin"]
     end
     Household -- "name lookups" --> DNS
@@ -71,6 +72,7 @@ flowchart TB
     Proxy --> Kuma
     Proxy --> Jelly
     Kuma -- "webhook events" --> HD
+    n8n -- "health reports and failure alerts" --> MailPush["Email and Pushover"]
     classDef grp fill:none,stroke:#6b7a8c
     class Access,Core,Apps grp
 ```
@@ -100,6 +102,7 @@ Web applications are reached by friendly names resolved by Pi-hole and routed by
 | Reverse proxy | <span class="status">Operational</span> |
 | Monitoring and notifications | <span class="status">Operational</span> |
 | Helpdesk ticket automation | <span class="status">Operational</span> |
+| n8n reporting and failure notifications | <span class="status">Operational</span> |
 | Tailscale remote access | <span class="status">Operational</span> |
 | Jellyfin media server | <span class="status">Operational</span> |
 | Dedicated multi-disk storage enclosure | <span class="status status--planned">Planned</span> |
