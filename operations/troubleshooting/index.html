@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A starting-point troubleshooting guide for unavailable services, name resolution, remote access and helpdesk automation.">
+        <meta name="description" content="A starting-point troubleshooting guide for unavailable services, name resolution, remote access, the Operations Centre and helpdesk automation.">
       
       
         <meta name="author" content="Homelab">
@@ -1264,6 +1264,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../maintenance/" class="md-nav__link">
         
   
@@ -1652,7 +1680,7 @@
 </ul>
 <p>Do not publish execution data or workflow exports until they have been checked for credentials, tokens, private endpoints and personal data.</p>
 <h2 id="by-symptom">By symptom<a class="headerlink" href="#by-symptom" title="Permanent link">&para;</a></h2>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Name does not resolve</label><label for="__tabbed_1_2">Remote access is unavailable</label><label for="__tabbed_1_3">Helpdesk automation misbehaves</label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><input id="__tabbed_1_4" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Name does not resolve</label><label for="__tabbed_1_2">Remote access is unavailable</label><label for="__tabbed_1_3">Operations Centre shows grey</label><label for="__tabbed_1_4">Helpdesk automation misbehaves</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <ul>
@@ -1675,6 +1703,16 @@
 </ul>
 </div>
 <div class="tabbed-block">
+<p>Grey means unknown, not failed.</p>
+<ul>
+<li>Confirm the workstation itself is connected to the home network.</li>
+<li>Check that the collector service is running and the status feed is recent.</li>
+<li>Allow a moment for monitoring to settle after the workstation resumes.</li>
+<li>If one source is affected, check its certificate and credentials.</li>
+<li>Use Uptime Kuma to confirm the actual state of the service.</li>
+</ul>
+</div>
+<div class="tabbed-block">
 <ul>
 <li>Check the relevant Uptime Kuma monitor history.</li>
 <li>Review webhook delivery and application logs.</li>
@@ -1689,7 +1727,7 @@
 <p>Name resolution and network reachability fail in different ways. Testing a service by its name and then by its address, where you are permitted to, quickly shows which of the two is broken.</p>
 </div>
 <p>This guide is a starting point. Add verified, service-specific recovery steps as operational experience grows.</p>
-<p class="related"><strong>Related:</strong> <a href="../monitoring/">Monitoring and alerting</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../../architecture/dns-design/">DNS design</a> &middot; <a href="../../architecture/remote-access/">Remote access</a> &middot; <a href="../../services/nginx-proxy-manager/">Nginx Proxy Manager</a></p>
+<p class="related"><strong>Related:</strong> <a href="../monitoring/">Monitoring and alerting</a> &middot; <a href="../operations-centre/">Operations Centre</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../../architecture/dns-design/">DNS design</a> &middot; <a href="../../architecture/remote-access/">Remote access</a> &middot; <a href="../../services/nginx-proxy-manager/">Nginx Proxy Manager</a></p>
 
 
 

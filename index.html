@@ -475,6 +475,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#operations-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operations Centre
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-environment" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1361,6 +1372,34 @@
   
   
     <li class="md-nav__item">
+      <a href="operations/operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="operations/maintenance/" class="md-nav__link">
         
   
@@ -1588,6 +1627,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#operations-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operations Centre
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-environment" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1670,7 +1720,8 @@
 <p class="hero__lead">Two Proxmox hosts, redundant Pi-hole DNS, a Docker application server, monitoring that opens its own support tickets, and private remote access over Tailscale. Built to learn infrastructure administration, and run day to day.</p>
 <p><a class="md-button md-button--primary" href="architecture/overview/">Explore the architecture <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a>
 <a class="md-button" href="#service-status">Service status</a>
-<a class="md-button" href="roadmap/">Roadmap</a></p>
+<a class="md-button" href="roadmap/">Roadmap</a>
+<a class="md-button" href="operations/operations-centre/">Operations Centre</a></p>
 <div class="stats">
 <div><b>2</b><span>Proxmox VE hosts</span></div>
 <div><b>2</b><span>Pi-hole DNS resolvers</span></div>
@@ -1678,6 +1729,16 @@
 <div><b>0</b><span>inbound port forwards</span></div>
 </div>
 </section>
+<h2 id="operations-centre">Operations Centre<a class="headerlink" href="#operations-centre" title="Permanent link">&para;</a></h2>
+<p>A custom dashboard on the native GNOME lock screen of the management workstation. It shows live infrastructure health across two displays, and was released after live integration and acceptance testing.</p>
+<dl class="svc-meta">
+  <div><dt>Status</dt><dd><span class="status">Operational</span></dd></div>
+  <div><dt>Release</dt><dd>v1.1.0, 31 December 2026</dd></div>
+  <div><dt>Sources</dt><dd>Proxmox VE, Pi-hole, Uptime Kuma, direct checks</dd></div>
+  <div><dt>Built with</dt><dd>Python, GJS and systemd</dd></div>
+</dl>
+
+<p><a href="operations/operations-centre/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Explore the project</a></p>
 <h2 id="the-environment">The environment<a class="headerlink" href="#the-environment" title="Permanent link">&para;</a></h2>
 <p>Everything runs on a private home network. Two physical Proxmox hosts carry the virtual machines and Linux containers; remote access is an authenticated Tailscale path rather than anything published to the internet.</p>
 <div class="diagram">
@@ -1788,6 +1849,12 @@ flowchart TB
 <td><span class="status">Operational</span></td>
 </tr>
 <tr>
+<td><a href="operations/operations-centre/">Operations Centre</a></td>
+<td>Lock-screen monitoring dashboard</td>
+<td>Ubuntu Desktop management workstation</td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
 <td><a href="infrastructure/storage/">Media storage enclosure</a></td>
 <td>Multi-drive media storage</td>
 <td>Proxmox host, shared to the media VM</td>
@@ -1809,10 +1876,10 @@ flowchart TB
 </table>
 <h2 id="technology">Technology<a class="headerlink" href="#technology" title="Permanent link">&para;</a></h2>
 <div class="tech">
-  <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">LXC</span></div>
+  <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">Ubuntu Desktop</span><span class="chip">LXC</span></div>
   <div class="tech__label">Network and DNS</div><div><span class="chip">Pi-hole</span><span class="chip">Nebula Sync</span><span class="chip">Nginx Proxy Manager</span><span class="chip">Tailscale</span></div>
   <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">n8n</span><span class="chip">Jellyfin</span></div>
-  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span></div>
+  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span><span class="chip">Operations Centre</span><span class="chip">Python</span><span class="chip">GNOME Shell</span></div>
   <div class="tech__label">Documentation</div><div><span class="chip">MkDocs Material</span><span class="chip">GitHub Pages</span><span class="chip">GitHub Actions</span></div>
 </div>
 
@@ -1836,7 +1903,7 @@ flowchart TB
 </li>
 <li>
 <p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm.5 6.5L9 12l2 2 4.5-4.5L17 11l-6 6z"/></svg></span> <strong>Operations</strong></p>
-<p>Backups, monitoring, maintenance, security and troubleshooting.</p>
+<p>Backups, monitoring, the Operations Centre, maintenance, security and troubleshooting.</p>
 <p><a href="operations/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Operations</a></p>
 </li>
 <li>

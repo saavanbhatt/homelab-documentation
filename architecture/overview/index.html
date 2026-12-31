@@ -602,6 +602,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#management-workstation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management workstation
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1355,6 +1366,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../operations/operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../operations/maintenance/" class="md-nav__link">
         
   
@@ -1623,6 +1662,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#management-workstation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management workstation
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1754,6 +1804,14 @@ flowchart TB
 <td><span class="status">Operational</span></td>
 </tr>
 <tr>
+<td>Homarr dashboard</td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
+<td>Operations Centre on the management workstation</td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
 <td>Tailscale remote access</td>
 <td><span class="status">Operational</span></td>
 </tr>
@@ -1767,7 +1825,9 @@ flowchart TB
 </tr>
 </tbody>
 </table>
-<p class="related"><strong>Related:</strong> <a href="../virtualisation/">Virtualisation</a> &middot; <a href="../network-design/">Network design</a> &middot; <a href="../dns-design/">DNS design</a> &middot; <a href="../remote-access/">Remote access</a> &middot; <a href="../../roadmap/">Roadmap</a></p>
+<h2 id="management-workstation">Management workstation<a class="headerlink" href="#management-workstation" title="Permanent link">&para;</a></h2>
+<p>A dedicated Ubuntu Desktop management workstation runs the <a href="../../operations/operations-centre/">Operations Centre</a>. It collects infrastructure measurements and shows them on a native dual-monitor lock-screen dashboard. It is separate from the server-side monitoring and alerting path, so alerts do not depend on it. See its <a href="../../operations/operations-centre/#architecture">architecture</a>.</p>
+<p class="related"><strong>Related:</strong> <a href="../virtualisation/">Virtualisation</a> &middot; <a href="../network-design/">Network design</a> &middot; <a href="../dns-design/">DNS design</a> &middot; <a href="../remote-access/">Remote access</a> &middot; <a href="../../operations/operations-centre/">Operations Centre</a> &middot; <a href="../../roadmap/">Roadmap</a></p>
 
 
 

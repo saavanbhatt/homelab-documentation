@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How the homelab is kept running - backups, monitoring, maintenance, security practice and troubleshooting.">
+        <meta name="description" content="How the homelab is kept running - backups, monitoring, the Operations Centre, maintenance, security practice and troubleshooting.">
       
       
         <meta name="author" content="Homelab">
@@ -1344,6 +1344,34 @@
   
   
     <li class="md-nav__item">
+      <a href="operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="maintenance/" class="md-nav__link">
         
   
@@ -1639,6 +1667,11 @@
 <td><span class="status">Operational</span></td>
 </tr>
 <tr>
+<td>See live infrastructure health on the lock screen</td>
+<td><a href="operations-centre/">Operations Centre</a></td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
 <td>Work out why a service, name or remote connection is failing</td>
 <td><a href="troubleshooting/">Troubleshooting</a></td>
 <td><span class="status">Operational</span></td>
@@ -1663,6 +1696,7 @@
 <h2 id="operating-principles">Operating principles<a class="headerlink" href="#operating-principles" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Detect first.</strong> Uptime Kuma watches hosts and web applications, and Pushover delivers outage and recovery alerts to a phone.</li>
+<li><strong>See the whole picture.</strong> The Operations Centre shows live health, incidents and gaps in protection while the management workstation is awake.</li>
 <li><strong>Track outages as tickets.</strong> Monitoring events are turned into helpdesk tickets, so an incident has a record rather than only a notification.</li>
 <li><strong>Change one thing at a time.</strong> Verify the service after each change and update the documentation if behaviour changed.</li>
 <li><strong>Back up, then prove it.</strong> A backup only counts once a restore has been shown to work.</li>
@@ -1678,7 +1712,7 @@
     D --&gt; E["Recovery detected"]
     E --&gt; F["Recovery notice,&lt;br/&gt;ticket resolved"]</code></pre>
 </div>
-<p class="diagram-note">The detailed lifecycle is described in <a href="monitoring/">monitoring and alerting</a>.</p>
+<p class="diagram-note">This path is driven by Uptime Kuma and does not depend on the Operations Centre. The detailed lifecycle is described in <a href="monitoring/">monitoring and alerting</a>.</p>
 
 
 

@@ -18,7 +18,7 @@
         <link rel="prev" href="../backups/">
       
       
-        <link rel="next" href="../maintenance/">
+        <link rel="next" href="../operations-centre/">
       
       
         
@@ -1361,10 +1361,49 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#local-operations-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local operations dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1667,6 +1706,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#local-operations-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local operations dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1689,6 +1739,36 @@
 
 <h1 id="monitoring-and-alerting">Monitoring and alerting<a class="headerlink" href="#monitoring-and-alerting" title="Permanent link">&para;</a></h1>
 <h2 id="monitoring-approach">Monitoring approach<a class="headerlink" href="#monitoring-approach" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Purpose</th>
+<th>Sends alerts</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../services/uptime-kuma/">Uptime Kuma</a></td>
+<td>Continuous availability checks</td>
+<td>Pushover and Helpdesk tickets</td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
+<td><a href="../../services/n8n/">n8n</a></td>
+<td>Scheduled daily health report</td>
+<td>Email, and Pushover if a workflow fails</td>
+<td><span class="status">Operational</span></td>
+</tr>
+<tr>
+<td><a href="../operations-centre/">Operations Centre</a></td>
+<td>Live view on the management workstation</td>
+<td>None, display only</td>
+<td><span class="status">Operational</span></td>
+</tr>
+</tbody>
+</table>
 <p>Uptime Kuma checks important infrastructure hosts and web applications. This provides visibility of availability and helps identify service interruptions.</p>
 <h2 id="alerting">Alerting<a class="headerlink" href="#alerting" title="Permanent link">&para;</a></h2>
 <p>Pushover sends mobile notifications for service outages and recoveries.</p>
@@ -1747,7 +1827,10 @@ flowchart TB
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test recovery events as well as outage events.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check that test events do not create unintended tickets.</li>
 </ul>
-<p class="related"><strong>Related:</strong> <a href="../../services/uptime-kuma/">Uptime Kuma</a> &middot; <a href="../../services/helpdesk/">Homelab Helpdesk</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../troubleshooting/">Troubleshooting</a></p>
+<h2 id="local-operations-dashboard">Local operations dashboard<a class="headerlink" href="#local-operations-dashboard" title="Permanent link">&para;</a></h2>
+<p>The <a href="../operations-centre/">Operations Centre</a> combines direct probes, Proxmox and Pi-hole API data and Uptime Kuma metrics into a local status feed. It shows live incidents, resource trends and maintenance state on the native lock screen.</p>
+<p>It sends no notifications and creates no tickets. Uptime Kuma does both independently, so alerts continue when the workstation is suspended or unavailable.</p>
+<p class="related"><strong>Related:</strong> <a href="../../services/uptime-kuma/">Uptime Kuma</a> &middot; <a href="../operations-centre/">Operations Centre</a> &middot; <a href="../../services/helpdesk/">Homelab Helpdesk</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../troubleshooting/">Troubleshooting</a></p>
 
 
 
@@ -1805,13 +1888,13 @@ flowchart TB
         
         
           
-          <a href="../maintenance/" class="md-footer__link md-footer__link--next" aria-label="Next: Maintenance">
+          <a href="../operations-centre/" class="md-footer__link md-footer__link--next" aria-label="Next: Operations Centre">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Maintenance
+                Operations Centre
               </div>
             </div>
             <div class="md-footer__button md-icon">

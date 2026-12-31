@@ -1355,6 +1355,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../operations/operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../operations/maintenance/" class="md-nav__link">
         
   
@@ -1682,7 +1710,7 @@
 </ul>
 <div class="admonition info">
 <p class="admonition-title">HTTPS is not part of the deployed design</p>
-<p>HTTPS and certificate management are not currently part of the deployed design. Traffic between devices on the home network and the proxy is therefore unencrypted HTTP; the services are protected by staying on the private network and by their own logins.</p>
+<p>HTTPS and certificate management are not currently part of the deployed design. Traffic between devices on the home network and the proxy is therefore unencrypted HTTP; the services are protected by staying on the private network and by their own logins. The <a href="../../operations/operations-centre/#security-design">Operations Centre</a> does not use this path: its authenticated integrations use verified TLS.</p>
 </div>
 <p>Official project: <a href="https://nginxproxymanager.com/">Nginx Proxy Manager</a>.</p>
 <p class="related"><strong>Related:</strong> <a href="../../architecture/network-design/">Network design</a> &middot; <a href="../pihole/">Pi-hole</a> &middot; <a href="../../infrastructure/docker/">Docker environment</a></p>

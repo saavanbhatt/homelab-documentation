@@ -953,6 +953,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#metrics-consumers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Metrics consumers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#operational-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1377,6 +1388,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../operations/operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../operations/maintenance/" class="md-nav__link">
         
   
@@ -1657,6 +1696,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#metrics-consumers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Metrics consumers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#operational-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1706,6 +1756,8 @@
 <p>The notification setup distinguishes service-down alerts from recovery messages.</p>
 <h2 id="helpdesk-integration">Helpdesk integration<a class="headerlink" href="#helpdesk-integration" title="Permanent link">&para;</a></h2>
 <p>Uptime Kuma sends events to <a href="../helpdesk/">Homelab Helpdesk</a>. The integration supports ticket creation, updates and resolution as services move through outage and recovery states. The full workflow is shown in <a href="../../operations/monitoring/">monitoring and alerting</a>.</p>
+<h2 id="metrics-consumers">Metrics consumers<a class="headerlink" href="#metrics-consumers" title="Permanent link">&para;</a></h2>
+<p>Two other tools read Uptime Kuma's metrics: the daily <a href="../n8n/">n8n</a> health report and the <a href="../../operations/operations-centre/">Operations Centre</a>. The Operations Centre connects through a restricted internal metrics proxy with verified TLS. Neither replaces Uptime Kuma's own notifications.</p>
 <h2 id="operational-checks">Operational checks<a class="headerlink" href="#operational-checks" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Confirm monitors are enabled and reporting.</li>
@@ -1714,7 +1766,7 @@
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Avoid treating a dashboard status indicator as proof of the underlying host's complete health.</li>
 </ul>
 <p>Official project: <a href="https://github.com/louislam/uptime-kuma">Uptime Kuma</a>.</p>
-<p class="related"><strong>Related:</strong> <a href="../../operations/monitoring/">Monitoring and alerting</a> &middot; <a href="../helpdesk/">Homelab Helpdesk</a> &middot; <a href="../../operations/troubleshooting/">Troubleshooting</a></p>
+<p class="related"><strong>Related:</strong> <a href="../../operations/monitoring/">Monitoring and alerting</a> &middot; <a href="../../operations/operations-centre/">Operations Centre</a> &middot; <a href="../helpdesk/">Homelab Helpdesk</a> &middot; <a href="../../operations/troubleshooting/">Troubleshooting</a></p>
 
 
 

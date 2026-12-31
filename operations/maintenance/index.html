@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://saavanbhatt.github.io/homelab-documentation/operations/maintenance/">
       
       
-        <link rel="prev" href="../monitoring/">
+        <link rel="prev" href="../operations-centre/">
       
       
         <link rel="next" href="../security/">
@@ -1261,6 +1261,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1350,6 +1378,17 @@
     <span class="md-ellipsis">
       
         Change records
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#operations-centre-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operations Centre checks
       
     </span>
   </a>
@@ -1601,6 +1640,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#operations-centre-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operations Centre checks
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1659,7 +1709,19 @@
 </div>
 <h2 id="change-records">Change records<a class="headerlink" href="#change-records" title="Permanent link">&para;</a></h2>
 <p>Significant changes should be recorded in the repository's development notes or commit history. Do not include secrets or sensitive command output.</p>
-<p class="related"><strong>Related:</strong> <a href="../backups/">Backups and recovery</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../../infrastructure/docker/">Docker environment</a> &middot; <a href="../monitoring/">Monitoring and alerting</a></p>
+<h2 id="operations-centre-checks">Operations Centre checks<a class="headerlink" href="#operations-centre-checks" title="Permanent link">&para;</a></h2>
+<p>Routine checks for the <a href="../operations-centre/">Operations Centre</a>:</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Review collector health, memory use and feed freshness.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check certificate validity, including the Pi-hole certificates.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Confirm maintenance windows have ended.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Keep independent outage notifications enabled.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Before and after a GNOME upgrade</p>
+<p>The extension was validated on GNOME Shell 50. After an upgrade, verify native authentication and display compatibility before enabling it.</p>
+</div>
+<p class="related"><strong>Related:</strong> <a href="../operations-centre/">Operations Centre</a> &middot; <a href="../backups/">Backups and recovery</a> &middot; <a href="../../services/n8n/">n8n</a> &middot; <a href="../../infrastructure/docker/">Docker environment</a> &middot; <a href="../monitoring/">Monitoring and alerting</a></p>
 
 
 
@@ -1700,7 +1762,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../monitoring/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Monitoring and alerting">
+          <a href="../operations-centre/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Operations Centre">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1710,7 +1772,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Monitoring and alerting
+                Operations Centre
               </div>
             </div>
           </a>

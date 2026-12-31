@@ -2,110 +2,114 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/architecture/dns-design/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/architecture/network-design/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/architecture/overview/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/architecture/remote-access/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/architecture/virtualisation/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/development/decisions/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/infrastructure/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/infrastructure/docker/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/infrastructure/linux/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/infrastructure/storage/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/backups/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/maintenance/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/monitoring/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://saavanbhatt.github.io/homelab-documentation/operations/operations-centre/</loc>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/security/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/operations/troubleshooting/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/roadmap/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/helpdesk/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/homarr/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/jellyfin/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/n8n/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/nebula-sync/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/nginx-proxy-manager/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/pihole/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://saavanbhatt.github.io/homelab-documentation/services/uptime-kuma/</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
 </urlset>

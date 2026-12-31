@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Debian and Ubuntu Server systems used for the homelab's containers and virtual machines.">
+        <meta name="description" content="Debian and Ubuntu Server systems used for the homelab's containers and virtual machines, and the Ubuntu Desktop management workstation.">
       
       
         <meta name="author" content="Homelab">
@@ -1157,6 +1157,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#management-workstation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management workstation
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1324,6 +1335,34 @@
     
   
     Monitoring and alerting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
   
 
     
@@ -1601,6 +1640,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#management-workstation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management workstation
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1623,7 +1673,7 @@
 
 <h1 id="linux-systems">Linux systems<a class="headerlink" href="#linux-systems" title="Permanent link">&para;</a></h1>
 <h2 id="operating-systems">Operating systems<a class="headerlink" href="#operating-systems" title="Permanent link">&para;</a></h2>
-<p>The homelab uses Debian and Ubuntu Server for Linux containers and virtual machines.</p>
+<p>The homelab uses Debian and Ubuntu Server for Linux containers and virtual machines, and Ubuntu Desktop on the management workstation.</p>
 <table>
 <thead>
 <tr>
@@ -1643,9 +1693,14 @@
 <td>Virtual machines</td>
 <td>Application server (Docker), media server (Jellyfin)</td>
 </tr>
+<tr>
+<td>Ubuntu Desktop</td>
+<td>Physical workstation</td>
+<td>Management workstation (Operations Centre)</td>
+</tr>
 </tbody>
 </table>
-<p>These systems host DNS, application, media and remote-access workloads.</p>
+<p>The Debian and Ubuntu Server systems host DNS, application, media and remote-access workloads.</p>
 <h2 id="administration">Administration<a class="headerlink" href="#administration" title="Permanent link">&para;</a></h2>
 <p>Linux systems are administered using standard server-management tools and SSH where appropriate. Administrative access should be limited to trusted devices and protected with strong authentication.</p>
 <h2 id="maintenance">Maintenance<a class="headerlink" href="#maintenance" title="Permanent link">&para;</a></h2>
@@ -1661,7 +1716,9 @@
 <p class="admonition-title">Kept private</p>
 <p>Exact usernames, hostnames, addresses and SSH configuration are kept private.</p>
 </div>
-<p class="related"><strong>Related:</strong> <a href="../../architecture/virtualisation/">Virtualisation</a> &middot; <a href="../../operations/maintenance/">Maintenance</a> &middot; <a href="../../operations/security/">Security practices</a></p>
+<h2 id="management-workstation">Management workstation<a class="headerlink" href="#management-workstation" title="Permanent link">&para;</a></h2>
+<p>Ubuntu Desktop 26.04 with GNOME Shell 50 and Wayland runs the <a href="../../operations/operations-centre/">Operations Centre</a>. Its Python collector runs as a user service, separate from the native graphical extension.</p>
+<p class="related"><strong>Related:</strong> <a href="../../operations/operations-centre/">Operations Centre</a> &middot; <a href="../../architecture/virtualisation/">Virtualisation</a> &middot; <a href="../../operations/maintenance/">Maintenance</a> &middot; <a href="../../operations/security/">Security practices</a></p>
 
 
 

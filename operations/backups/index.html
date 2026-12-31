@@ -1344,6 +1344,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../operations-centre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations Centre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../maintenance/" class="md-nav__link">
         
   
@@ -1644,8 +1672,8 @@
 </tr>
 <tr>
 <td>Proxmox VM and container backups</td>
-<td>Backup jobs for important guests</td>
-<td><span class="status status--verify">Not verified</span></td>
+<td>No backup coverage configured yet</td>
+<td><span class="status status--planned">Planned</span></td>
 </tr>
 <tr>
 <td>Copies on separate storage</td>
@@ -1659,9 +1687,9 @@
 <p class="admonition-title">Local backups are not disaster recovery</p>
 <p>This protects ticket data against some application-level failures, but a local backup on the same host is not a complete disaster-recovery strategy.</p>
 </div>
-<div class="admonition verify">
-<p class="admonition-title">Not yet verified: guest backup coverage</p>
-<p>Broader VM and container backup coverage is on the roadmap to be reviewed. Until that review is done and recorded here, do not assume that every guest has a tested backup.</p>
+<div class="admonition planned">
+<p class="admonition-title">Not yet configured: guest backup coverage</p>
+<p>Backup coverage for the VMs and containers has not been configured yet. The <a href="../operations-centre/">Operations Centre</a> keeps this gap visible, but does not resolve it. Improving and testing coverage is on the <a href="../../roadmap/#planned-or-in-progress">roadmap</a>.</p>
 </div>
 <h2 id="recovery-principles">Recovery principles<a class="headerlink" href="#recovery-principles" title="Permanent link">&para;</a></h2>
 <ol>
@@ -1675,12 +1703,12 @@
 <h2 id="planned-improvements">Planned improvements<a class="headerlink" href="#planned-improvements" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test a full Helpdesk database restoration.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Review backup coverage for important VMs and containers.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Configure and test backup coverage for important VMs and containers.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Keep copies of critical backups on separate storage.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Document recovery priorities and dependencies.</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Periodically test that backups are usable.</li>
 </ul>
-<p class="related"><strong>Related:</strong> <a href="../../services/helpdesk/">Helpdesk</a> &middot; <a href="../../infrastructure/storage/">Storage</a> &middot; <a href="../maintenance/">Maintenance</a> &middot; <a href="../../roadmap/">Roadmap</a></p>
+<p class="related"><strong>Related:</strong> <a href="../operations-centre/">Operations Centre</a> &middot; <a href="../../services/helpdesk/">Helpdesk</a> &middot; <a href="../../infrastructure/storage/">Storage</a> &middot; <a href="../maintenance/">Maintenance</a> &middot; <a href="../../roadmap/">Roadmap</a></p>
 
 
 
