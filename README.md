@@ -25,16 +25,22 @@ The homelab currently includes:
 | Area | Technologies |
 |---|---|
 | Virtualisation | Proxmox VE |
-| Operating Systems | Debian, Ubuntu Server |
+| Operating Systems | Debian, Ubuntu Server, Ubuntu Desktop |
 | DNS & Network Services | Pi-hole, Nebula Sync |
 | Reverse Proxy | Nginx Proxy Manager |
 | Monitoring & Alerts | Uptime Kuma, Pushover |
 | Helpdesk | Custom Homelab Helpdesk |
 | Automation | Docker Compose, webhook integrations |
 | Media Server | Jellyfin |
-| Dashboard | Homarr |
+| Dashboards | Homarr, Homelab Operations Centre |
 | Remote Access | Tailscale |
 | Documentation | MkDocs, Material for MkDocs, GitHub Pages |
+
+## Operations Centre
+
+The Homelab Operations Centre is a live infrastructure dashboard on the native GNOME lock screen of the management workstation. Its first stable operational release, v1.1.0, was completed on 31 December 2026.
+
+See the [project showcase](docs/operations/operations-centre.md) for its architecture, acceptance results and limitations.
 
 ## Documentation
 
@@ -43,7 +49,7 @@ The documentation website contains the detailed project information, organised i
 - **Architecture** – infrastructure design and network architecture.
 - **Infrastructure** – Proxmox hosts, virtual machines and containers.
 - **Services** – documentation for deployed applications and services.
-- **Operations** – maintenance, backups, monitoring and recovery procedures.
+- **Operations** – the Operations Centre, maintenance, backups, monitoring and recovery procedures.
 - **Development** – project implementation and configuration details.
 - **Roadmap** – planned improvements and future development.
 

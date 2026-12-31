@@ -1,5 +1,5 @@
 site_name: Homelab Documentation
-site_description: Public documentation of a personal homelab - Proxmox virtualisation, redundant Pi-hole DNS, Docker services, n8n workflow automation, monitoring, helpdesk automation and private remote access.
+site_description: Public documentation of a personal homelab - Proxmox virtualisation, redundant Pi-hole DNS, Docker services, n8n workflow automation, monitoring, native Operations Centre, helpdesk automation and private remote access.
 site_author: Homelab
 site_url: https://saavanbhatt.github.io/homelab-documentation/
 
@@ -109,6 +109,7 @@ nav:
       - Overview: operations/index.md
       - Backups and recovery: operations/backups.md
       - Monitoring and alerting: operations/monitoring.md
+      - Operations Centre: operations/operations-centre.md
       - Maintenance: operations/maintenance.md
       - Security practices: operations/security.md
       - Troubleshooting: operations/troubleshooting.md

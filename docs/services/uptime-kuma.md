@@ -33,6 +33,10 @@ The notification setup distinguishes service-down alerts from recovery messages.
 
 Uptime Kuma sends events to [Homelab Helpdesk](helpdesk.md). The integration supports ticket creation, updates and resolution as services move through outage and recovery states. The full workflow is shown in [monitoring and alerting](../operations/monitoring.md).
 
+## Metrics consumers
+
+Two other tools read Uptime Kuma's metrics: the daily [n8n](n8n.md) health report and the [Operations Centre](../operations/operations-centre.md). The Operations Centre connects through a restricted internal metrics proxy with verified TLS. Neither replaces Uptime Kuma's own notifications.
+
 ## Operational checks
 
 - [ ] Confirm monitors are enabled and reporting.
@@ -42,5 +46,5 @@ Uptime Kuma sends events to [Homelab Helpdesk](helpdesk.md). The integration sup
 
 Official project: [Uptime Kuma](https://github.com/louislam/uptime-kuma).
 
-**Related:** [Monitoring and alerting](../operations/monitoring.md) &middot; [Homelab Helpdesk](helpdesk.md) &middot; [Troubleshooting](../operations/troubleshooting.md)
+**Related:** [Monitoring and alerting](../operations/monitoring.md) &middot; [Operations Centre](../operations/operations-centre.md) &middot; [Homelab Helpdesk](helpdesk.md) &middot; [Troubleshooting](../operations/troubleshooting.md)
 { .related }

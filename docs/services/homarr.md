@@ -21,6 +21,10 @@ The board is organised into categories so related services can be found quickly.
 
 The dashboard contains sections for infrastructure, network and DNS, monitoring, media, support and automation. Applications include the relevant Proxmox hosts, Pi-hole dashboards, Nginx Proxy Manager, Uptime Kuma, Jellyfin, Homelab Helpdesk and n8n.
 
+## Homarr and the Operations Centre
+
+Homarr is the place to open services from a browser. The [Operations Centre](../operations/operations-centre.md) is a separate, display-only view of live infrastructure health on the management workstation's lock screen.
+
 ## Availability checks
 
 Application tiles can use health checks to show whether a service is responding. The n8n tile uses its health endpoint over the shared Docker proxy network. This checks the application directly from Homarr rather than relying on a browser-side URL.
@@ -33,5 +37,5 @@ The dashboard is intended for private access. Do not publish screenshots that re
 
 Official project: [Homarr](https://homarr.dev/).
 
-**Related:** [Services overview](index.md) &middot; [n8n](n8n.md) &middot; [Docker environment](../infrastructure/docker.md)
+**Related:** [Services overview](index.md) &middot; [Operations Centre](../operations/operations-centre.md) &middot; [n8n](n8n.md) &middot; [Docker environment](../infrastructure/docker.md)
 { .related }

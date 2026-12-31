@@ -10,7 +10,7 @@ description: What is backed up today, what is still planned, and the principles 
 |---|---|---|
 | Homelab Helpdesk database | Automated compressed dumps, rolling local retention | <span class="status">Operational</span> |
 | Helpdesk restore procedure | Full test restoration | <span class="status status--planned">Planned</span> |
-| Proxmox VM and container backups | Backup jobs for important guests | <span class="status status--verify">Not verified</span> |
+| Proxmox VM and container backups | No backup coverage configured yet | <span class="status status--planned">Planned</span> |
 | Copies on separate storage | Critical backups kept off the source host | <span class="status status--planned">Planned</span> |
 
 Homelab Helpdesk has an automated database backup process. Compressed database dumps are retained locally with a limited rolling retention period.
@@ -18,8 +18,8 @@ Homelab Helpdesk has an automated database backup process. Compressed database d
 !!! warning "Local backups are not disaster recovery"
     This protects ticket data against some application-level failures, but a local backup on the same host is not a complete disaster-recovery strategy.
 
-!!! verify "Not yet verified: guest backup coverage"
-    Broader VM and container backup coverage is on the roadmap to be reviewed. Until that review is done and recorded here, do not assume that every guest has a tested backup.
+!!! planned "Not yet configured: guest backup coverage"
+    Backup coverage for the VMs and containers has not been configured yet. The [Operations Centre](operations-centre.md) keeps this gap visible, but does not resolve it. Improving and testing coverage is on the [roadmap](../roadmap/index.md#planned-or-in-progress).
 
 ## Recovery principles
 
@@ -33,10 +33,10 @@ Homelab Helpdesk has an automated database backup process. Compressed database d
 ## Planned improvements
 
 - [ ] Test a full Helpdesk database restoration.
-- [ ] Review backup coverage for important VMs and containers.
+- [ ] Configure and test backup coverage for important VMs and containers.
 - [ ] Keep copies of critical backups on separate storage.
 - [ ] Document recovery priorities and dependencies.
 - [ ] Periodically test that backups are usable.
 
-**Related:** [Helpdesk](../services/helpdesk.md) &middot; [Storage](../infrastructure/storage.md) &middot; [Maintenance](maintenance.md) &middot; [Roadmap](../roadmap/index.md)
+**Related:** [Operations Centre](operations-centre.md) &middot; [Helpdesk](../services/helpdesk.md) &middot; [Storage](../infrastructure/storage.md) &middot; [Maintenance](maintenance.md) &middot; [Roadmap](../roadmap/index.md)
 { .related }

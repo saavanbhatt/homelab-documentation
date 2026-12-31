@@ -20,7 +20,7 @@ The goal is to explain how services are hosted and maintained without publishing
 
 -   :material-server: **Linux systems**
 
-    Debian and Ubuntu Server across the containers and virtual machines.
+    Debian and Ubuntu Server across the containers and virtual machines, with Ubuntu Desktop on the management workstation.
 
     <span class="status">Operational</span>
 

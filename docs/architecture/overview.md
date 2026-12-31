@@ -103,9 +103,15 @@ Web applications are reached by friendly names resolved by Pi-hole and routed by
 | Monitoring and notifications | <span class="status">Operational</span> |
 | Helpdesk ticket automation | <span class="status">Operational</span> |
 | n8n reporting and failure notifications | <span class="status">Operational</span> |
+| Homarr dashboard | <span class="status">Operational</span> |
+| Operations Centre on the management workstation | <span class="status">Operational</span> |
 | Tailscale remote access | <span class="status">Operational</span> |
 | Jellyfin media server | <span class="status">Operational</span> |
 | Dedicated multi-disk storage enclosure | <span class="status status--planned">Planned</span> |
 
-**Related:** [Virtualisation](virtualisation.md) &middot; [Network design](network-design.md) &middot; [DNS design](dns-design.md) &middot; [Remote access](remote-access.md) &middot; [Roadmap](../roadmap/index.md)
+## Management workstation
+
+A dedicated Ubuntu Desktop management workstation runs the [Operations Centre](../operations/operations-centre.md). It collects infrastructure measurements and shows them on a native dual-monitor lock-screen dashboard. It is separate from the server-side monitoring and alerting path, so alerts do not depend on it. See its [architecture](../operations/operations-centre.md#architecture).
+
+**Related:** [Virtualisation](virtualisation.md) &middot; [Network design](network-design.md) &middot; [DNS design](dns-design.md) &middot; [Remote access](remote-access.md) &middot; [Operations Centre](../operations/operations-centre.md) &middot; [Roadmap](../roadmap/index.md)
 { .related }

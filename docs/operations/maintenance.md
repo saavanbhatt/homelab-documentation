@@ -48,5 +48,17 @@ flowchart TD
 
 Significant changes should be recorded in the repository's development notes or commit history. Do not include secrets or sensitive command output.
 
-**Related:** [Backups and recovery](backups.md) &middot; [n8n](../services/n8n.md) &middot; [Docker environment](../infrastructure/docker.md) &middot; [Monitoring and alerting](monitoring.md)
+## Operations Centre checks
+
+Routine checks for the [Operations Centre](operations-centre.md):
+
+- [ ] Review collector health, memory use and feed freshness.
+- [ ] Check certificate validity, including the Pi-hole certificates.
+- [ ] Confirm maintenance windows have ended.
+- [ ] Keep independent outage notifications enabled.
+
+!!! warning "Before and after a GNOME upgrade"
+    The extension was validated on GNOME Shell 50. After an upgrade, verify native authentication and display compatibility before enabling it.
+
+**Related:** [Operations Centre](operations-centre.md) &middot; [Backups and recovery](backups.md) &middot; [n8n](../services/n8n.md) &middot; [Docker environment](../infrastructure/docker.md) &middot; [Monitoring and alerting](monitoring.md)
 { .related }

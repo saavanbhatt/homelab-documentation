@@ -6,6 +6,12 @@ description: How Uptime Kuma, Pushover and Homelab Helpdesk work together to det
 
 ## Monitoring approach
 
+| Layer | Purpose | Sends alerts | State |
+|---|---|---|---|
+| [Uptime Kuma](../services/uptime-kuma.md) | Continuous availability checks | Pushover and Helpdesk tickets | <span class="status">Operational</span> |
+| [n8n](../services/n8n.md) | Scheduled daily health report | Email, and Pushover if a workflow fails | <span class="status">Operational</span> |
+| [Operations Centre](operations-centre.md) | Live view on the management workstation | None, display only | <span class="status">Operational</span> |
+
 Uptime Kuma checks important infrastructure hosts and web applications. This provides visibility of availability and helps identify service interruptions.
 
 ## Alerting
@@ -13,7 +19,6 @@ Uptime Kuma checks important infrastructure hosts and web applications. This pro
 Pushover sends mobile notifications for service outages and recoveries.
 
 The monitoring system is also integrated with Homelab Helpdesk so relevant outages can be tracked as tickets. n8n provides a separate automation layer for scheduled health reporting and workflow-failure notifications.
-
 
 ## Automated health reporting
 
@@ -77,5 +82,11 @@ The integration has been tested for normal outage and recovery behaviour, duplic
 - [ ] Test recovery events as well as outage events.
 - [ ] Check that test events do not create unintended tickets.
 
-**Related:** [Uptime Kuma](../services/uptime-kuma.md) &middot; [Homelab Helpdesk](../services/helpdesk.md) &middot; [n8n](../services/n8n.md) &middot; [Troubleshooting](troubleshooting.md)
+## Local operations dashboard
+
+The [Operations Centre](operations-centre.md) combines direct probes, Proxmox and Pi-hole API data and Uptime Kuma metrics into a local status feed. It shows live incidents, resource trends and maintenance state on the native lock screen.
+
+It sends no notifications and creates no tickets. Uptime Kuma does both independently, so alerts continue when the workstation is suspended or unavailable.
+
+**Related:** [Uptime Kuma](../services/uptime-kuma.md) &middot; [Operations Centre](operations-centre.md) &middot; [Homelab Helpdesk](../services/helpdesk.md) &middot; [n8n](../services/n8n.md) &middot; [Troubleshooting](troubleshooting.md)
 { .related }

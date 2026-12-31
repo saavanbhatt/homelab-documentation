@@ -17,6 +17,7 @@ hide:
 [Explore the architecture :material-arrow-right:](architecture/overview.md){ .md-button .md-button--primary }
 [Service status](#service-status){ .md-button }
 [Roadmap](roadmap/index.md){ .md-button }
+[Operations Centre](operations/operations-centre.md){ .md-button }
 
 <div class="stats">
   <div><b>2</b><span>Proxmox VE hosts</span></div>
@@ -26,6 +27,19 @@ hide:
 </div>
 
 </section>
+
+## Operations Centre
+
+A custom dashboard on the native GNOME lock screen of the management workstation. It shows live infrastructure health across two displays, and was released after live integration and acceptance testing.
+
+<dl class="svc-meta">
+  <div><dt>Status</dt><dd><span class="status">Operational</span></dd></div>
+  <div><dt>Release</dt><dd>v1.1.0, 31 December 2026</dd></div>
+  <div><dt>Sources</dt><dd>Proxmox VE, Pi-hole, Uptime Kuma, direct checks</dd></div>
+  <div><dt>Built with</dt><dd>Python, GJS and systemd</dd></div>
+</dl>
+
+[:octicons-arrow-right-24: Explore the project](operations/operations-centre.md)
 
 ## The environment
 
@@ -88,6 +102,7 @@ Conceptual view only: no addresses, hostnames or exact configuration are publish
 | [Jellyfin](services/jellyfin.md) | Media server | Native, Ubuntu Server VM | <span class="status">Operational</span> <span class="status status--planned">Storage planned</span> |
 | [Homarr](services/homarr.md) | Service dashboard | Docker | <span class="status">Operational</span> |
 | [n8n](services/n8n.md) | Workflow automation and reporting | Docker Compose | <span class="status">Operational</span> |
+| [Operations Centre](operations/operations-centre.md) | Lock-screen monitoring dashboard | Ubuntu Desktop management workstation | <span class="status">Operational</span> |
 | [Media storage enclosure](infrastructure/storage.md) | Multi-drive media storage | Proxmox host, shared to the media VM | <span class="status status--planned">Planned</span> |
 | [Helpdesk restore test](operations/backups.md) | Proving the database backups restore | Helpdesk database | <span class="status status--planned">Planned</span> |
 | [Public documentation](roadmap/index.md) | This site | MkDocs and GitHub Pages | <span class="status status--dev">In development</span> |
@@ -95,10 +110,10 @@ Conceptual view only: no addresses, hostnames or exact configuration are publish
 ## Technology
 
 <div class="tech">
-  <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">LXC</span></div>
+  <div class="tech__label">Platform</div><div><span class="chip">Proxmox VE</span><span class="chip">Debian</span><span class="chip">Ubuntu Server</span><span class="chip">Ubuntu Desktop</span><span class="chip">LXC</span></div>
   <div class="tech__label">Network and DNS</div><div><span class="chip">Pi-hole</span><span class="chip">Nebula Sync</span><span class="chip">Nginx Proxy Manager</span><span class="chip">Tailscale</span></div>
   <div class="tech__label">Applications</div><div><span class="chip">Docker Compose</span><span class="chip">Homelab Helpdesk</span><span class="chip">PostgreSQL</span><span class="chip">Homarr</span><span class="chip">n8n</span><span class="chip">Jellyfin</span></div>
-  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span></div>
+  <div class="tech__label">Monitoring</div><div><span class="chip">Uptime Kuma</span><span class="chip">Pushover</span><span class="chip">n8n</span><span class="chip">Operations Centre</span><span class="chip">Python</span><span class="chip">GNOME Shell</span></div>
   <div class="tech__label">Documentation</div><div><span class="chip">MkDocs Material</span><span class="chip">GitHub Pages</span><span class="chip">GitHub Actions</span></div>
 </div>
 
@@ -126,7 +141,7 @@ Conceptual view only: no addresses, hostnames or exact configuration are publish
 
 -   :material-clipboard-check-outline: **Operations**
 
-    Backups, monitoring, maintenance, security and troubleshooting.
+    Backups, monitoring, the Operations Centre, maintenance, security and troubleshooting.
 
     [:octicons-arrow-right-24: Operations](operations/index.md)
 

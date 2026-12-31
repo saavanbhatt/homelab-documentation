@@ -1,5 +1,5 @@
 ---
-description: How the homelab is kept running - backups, monitoring, maintenance, security practice and troubleshooting.
+description: How the homelab is kept running - backups, monitoring, the Operations Centre, maintenance, security practice and troubleshooting.
 ---
 
 # Operations
@@ -11,6 +11,7 @@ This section describes how the homelab is kept running: how problems are detecte
 | If you need to... | Go to | State |
 |---|---|---|
 | Understand how outages are detected and reported | [Monitoring and alerting](monitoring.md) | <span class="status">Operational</span> |
+| See live infrastructure health on the lock screen | [Operations Centre](operations-centre.md) | <span class="status">Operational</span> |
 | Work out why a service, name or remote connection is failing | [Troubleshooting](troubleshooting.md) | <span class="status">Operational</span> |
 | Make a change without breaking DNS or remote access | [Maintenance](maintenance.md) | <span class="status">Operational</span> |
 | Check what is backed up, and how recovery should work | [Backups and recovery](backups.md) | <span class="status">Operational</span> <span class="status status--planned">Restore test planned</span> |
@@ -19,6 +20,7 @@ This section describes how the homelab is kept running: how problems are detecte
 ## Operating principles
 
 - **Detect first.** Uptime Kuma watches hosts and web applications, and Pushover delivers outage and recovery alerts to a phone.
+- **See the whole picture.** The Operations Centre shows live health, incidents and gaps in protection while the management workstation is awake.
 - **Track outages as tickets.** Monitoring events are turned into helpdesk tickets, so an incident has a record rather than only a notification.
 - **Change one thing at a time.** Verify the service after each change and update the documentation if behaviour changed.
 - **Back up, then prove it.** A backup only counts once a restore has been shown to work.
@@ -40,5 +42,5 @@ flowchart LR
 
 </div>
 
-The detailed lifecycle is described in [monitoring and alerting](monitoring.md).
+This path is driven by Uptime Kuma and does not depend on the Operations Centre. The detailed lifecycle is described in [monitoring and alerting](monitoring.md).
 { .diagram-note }

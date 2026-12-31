@@ -16,10 +16,13 @@ This page records selected design choices and the reasoning behind them. It is n
 | Access | Tailscale subnet routing | Enable private remote access without exposing application ports publicly. |
 | Applications | Docker Compose for application services | Keep application deployments organised and reproducible. |
 | Applications | Native Jellyfin installation | Deliberate choice to run Jellyfin directly on its media VM rather than in Docker. |
+| Monitoring | Dashboard on the native GNOME lock screen | Show infrastructure health across two displays while GNOME's own authentication stays in control. |
+| Monitoring | Separate collector and extension, joined by a local file | Keep credentials and network access out of the graphical layer. |
+| Monitoring | Alerting stays with Uptime Kuma | Notifications and tickets continue when the workstation is suspended or unavailable. |
 | Documentation | MkDocs Material | Generate a searchable, navigable documentation website from Markdown. |
 
 !!! note "Decisions change"
     Decisions may change as the homelab evolves. Update this page when a significant architectural choice is made or replaced.
 
-**Related:** [Architecture overview](../architecture/overview.md) &middot; [Roadmap](../roadmap/index.md)
+**Related:** [Operations Centre](../operations/operations-centre.md) &middot; [Architecture overview](../architecture/overview.md) &middot; [Roadmap](../roadmap/index.md)
 { .related }

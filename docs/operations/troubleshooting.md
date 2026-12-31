@@ -1,5 +1,5 @@
 ---
-description: A starting-point troubleshooting guide for unavailable services, name resolution, remote access and helpdesk automation.
+description: A starting-point troubleshooting guide for unavailable services, name resolution, remote access, the Operations Centre and helpdesk automation.
 ---
 
 # Troubleshooting
@@ -62,6 +62,16 @@ Do not publish execution data or workflow exports until they have been checked f
     - Check the relevant DNS configuration.
     - Test reachability separately from name resolution.
 
+=== "Operations Centre shows grey"
+
+    Grey means unknown, not failed.
+
+    - Confirm the workstation itself is connected to the home network.
+    - Check that the collector service is running and the status feed is recent.
+    - Allow a moment for monitoring to settle after the workstation resumes.
+    - If one source is affected, check its certificate and credentials.
+    - Use Uptime Kuma to confirm the actual state of the service.
+
 === "Helpdesk automation misbehaves"
 
     - Check the relevant Uptime Kuma monitor history.
@@ -74,5 +84,5 @@ Do not publish execution data or workflow exports until they have been checked f
 
 This guide is a starting point. Add verified, service-specific recovery steps as operational experience grows.
 
-**Related:** [Monitoring and alerting](monitoring.md) &middot; [n8n](../services/n8n.md) &middot; [DNS design](../architecture/dns-design.md) &middot; [Remote access](../architecture/remote-access.md) &middot; [Nginx Proxy Manager](../services/nginx-proxy-manager.md)
+**Related:** [Monitoring and alerting](monitoring.md) &middot; [Operations Centre](operations-centre.md) &middot; [n8n](../services/n8n.md) &middot; [DNS design](../architecture/dns-design.md) &middot; [Remote access](../architecture/remote-access.md) &middot; [Nginx Proxy Manager](../services/nginx-proxy-manager.md)
 { .related }

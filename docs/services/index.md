@@ -41,4 +41,6 @@ Each service page explains its purpose, deployment approach and operational note
 
 </div>
 
+The [Operations Centre](../operations/operations-centre.md) is not a hosted service: it runs on the management workstation and shows the live state of the services above.
+
 For how the pieces connect, see the [architecture overview](../architecture/overview.md). For where the Docker-hosted services run, see the [Docker environment](../infrastructure/docker.md).

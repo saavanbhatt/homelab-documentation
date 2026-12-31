@@ -27,6 +27,7 @@ This roadmap distinguishes deployed functionality from work that is still planne
 - [x] n8n deployed for scheduled health reporting and workflow-failure notifications.
 - [x] Jellyfin installed natively on a dedicated VM.
 - [x] Tailscale subnet routing and remote split DNS.
+- [x] [Homelab Operations Centre v1.1.0](../operations/operations-centre.md): native lock-screen dashboard and live collector, accepted and released privately on 31 December 2026.
 
 ## Planned or in progress
 
@@ -36,11 +37,11 @@ This roadmap distinguishes deployed functionality from work that is still planne
 | Expand media storage using a suitable multi-drive enclosure | Storage | <span class="status status--planned">Planned</span> |
 | Configure and validate shared storage for the media server | Storage | <span class="status status--planned">Planned</span> |
 | Test Helpdesk database restoration | Recovery | <span class="status status--planned">Planned</span> |
-| Improve and test broader VM and container backup coverage | Recovery | <span class="status status--planned">Planned</span> |
-
+| Plan internal certificate lifecycle and renewal monitoring | Security | <span class="status status--planned">Planned</span> |
+| Configure and test broader VM and container backup coverage | Recovery | <span class="status status--planned">Planned</span> |
 
 !!! note "How items are marked"
     Only mark an item complete after it has been implemented and tested. Keep future ideas in the planned section until they are genuinely deployed. An item is marked *in development* only once work on it has demonstrably started.
 
-**Related:** [Storage](../infrastructure/storage.md) &middot; [Backups and recovery](../operations/backups.md) &middot; [Technical decisions](../development/decisions.md)
+**Related:** [Operations Centre](../operations/operations-centre.md) &middot; [Storage](../infrastructure/storage.md) &middot; [Backups and recovery](../operations/backups.md) &middot; [Technical decisions](../development/decisions.md)
 { .related }

@@ -56,7 +56,7 @@ Exact hostnames, backend addresses and proxy rules are intentionally omitted.
 - Do not publish proxy configuration exports containing internal addresses or credentials.
 
 !!! info "HTTPS is not part of the deployed design"
-    HTTPS and certificate management are not currently part of the deployed design. Traffic between devices on the home network and the proxy is therefore unencrypted HTTP; the services are protected by staying on the private network and by their own logins.
+    HTTPS and certificate management are not currently part of the deployed design. Traffic between devices on the home network and the proxy is therefore unencrypted HTTP; the services are protected by staying on the private network and by their own logins. The [Operations Centre](../operations/operations-centre.md#security-design) does not use this path: its authenticated integrations use verified TLS.
 
 Official project: [Nginx Proxy Manager](https://nginxproxymanager.com/).
 

@@ -29,6 +29,10 @@ The instances use a filtered upstream DNS configuration. The precise resolver se
 
 [Nebula Sync](nebula-sync.md) synchronises selected local DNS and filtering configuration between the two Pi-hole instances.
 
+## Monitoring
+
+The [Operations Centre](../operations/operations-centre.md) reads query totals and blocking statistics from both instances over verified TLS. The Pi-hole certificates it relies on need manual renewal until a suitable certificate lifecycle is in place.
+
 ## Operations
 
 - Check both dashboards after planned changes.
